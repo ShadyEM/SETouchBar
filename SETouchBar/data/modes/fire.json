@@ -1,0 +1,43 @@
+{
+  "name": "Fire",
+  "font": { "face": "Impact", "height": 36, "bold": false },
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#dc2800", "a": "#ff8c00", "b": "#ffdc3c", "c": "#ffffdc" },
+    "pixels": [
+      "......k.........",
+      ".......k........",
+      ".......kk.......",
+      "......kkk..k....",
+      "....k.kakk.k....",
+      "....kkkaakkk....",
+      "...kkkaaaakkk...",
+      "...kkaaaaaakk...",
+      "..kkaabaaaaakk..",
+      "..kkaabbabaakk..",
+      "..kaabbbbbbaak..",
+      "..kaabbccbbaak..",
+      "..kaabccccbaak..",
+      "...kaabccbaak...",
+      "....kaabbaak....",
+      "......kkkk......"
+    ]
+  },
+  "background": [
+    { "type": "fire", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#ffe678", "left": 6, "right": 6, "top": 5, "bottom": 5 },
+    { "type": "box", "when": "idle", "color": "#140000", "left": 6, "right": 6, "top": 5, "bottom": 5, "opacity": 76 },
+    { "type": "label", "when": "idle", "color": "#000000", "down": -3 },
+    { "type": "label", "when": "idle", "color": "#000000", "down": 3 },
+    { "type": "label", "when": "idle", "color": "#fff0be" },
+    { "type": "label", "when": "held", "color": "#780a00" }
+  ],
+  "windows": {
+    "accent": "#be1400", "taskbar": "#280500", "dark": true, "pointer": "#ffaa00", "pointerLine": "#280000", "pitch": 65, "rows": 360, "moment": 100,
+    "wallpaper": [
+      { "type": "fire", "height": -18, "music": 0 }
+    ]
+  }
+}

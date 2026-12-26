@@ -1,0 +1,44 @@
+{
+  "name": "Falling Blocks",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#c85aff", "a": "#500078", "e": "#00c8f0", "d": "#006478", "h": "#f0a000", "g": "#785000" },
+    "pixels": [
+      "....aaaa........",
+      "....akka........",
+      "....akka........",
+      "aaaaaaaaaaaa....",
+      "akkaakkaakka....",
+      "akkaakkaakka....",
+      "aaaaaaaaaaaa....",
+      "............dddd",
+      "............deed",
+      "gggg....ggggdeed",
+      "ghhg....ghhgdddd",
+      "ghhg....ghhgdeed",
+      "ggggggggggggdeed",
+      "ghhgghhgghhgdddd",
+      "ghhgghhgghhgdeed",
+      "ggggggggggggdddd"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#0c0c18" },
+    { "type": "falling-blocks", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "key", "left": 5, "right": 5, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "idle", "color": "#000000", "left": 5, "right": 5, "top": 4, "bottom": 4, "opacity": 75 },
+    { "type": "outline", "when": "idle", "color": "key", "thickness": 2, "left": 5, "right": 5, "top": 4, "bottom": 4, "opacity": 59 },
+    { "type": "label", "when": "held", "color": "#000000", "music": 100 },
+    { "type": "label", "when": "idle", "color": "key", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#7a00c8", "taskbar": "#0c0c18", "dark": true, "pitch": 115, "rows": 240,
+    "wallpaper": [
+      { "type": "box", "color": "#0c0c18", "to": "#1c1c3c" },
+      { "type": "falling-blocks" }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+add_executable(touchbar-clear source/SEClearExample.cpp)
+add_executable(touchbar-marquee source/SEMarqueeExample.cpp header/SERenderText.h)
+add_executable(touchbar-buttons source/SEButtonsExample.cpp header/SERenderText.h)
+
+foreach(EXAMPLE touchbar-clear touchbar-marquee touchbar-buttons)
+    target_include_directories(${EXAMPLE} PRIVATE header)
+    target_compile_definitions(${EXAMPLE} PRIVATE ${SETOUCHBAR_DEFINITIONS})
+    target_compile_options(${EXAMPLE} PRIVATE ${SETOUCHBAR_WARNINGS})
+    target_link_libraries(${EXAMPLE} PRIVATE touchbar gdi32 user32 winmm)
+endforeach()

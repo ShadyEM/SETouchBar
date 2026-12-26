@@ -1,0 +1,53 @@
+{
+  "name": "Shadow Arena",
+  "icon": {
+    "colors": { "g": "#1e8c82", "G": "#50dcc8", "W": "#e6fff5", "s": "#96968c", "b": "#64645f", "S": "#32322f" },
+    "pixels": [
+      "......gg........",
+      ".....gGg........",
+      "....gGWg..g.....",
+      "....gGWGg.gg....",
+      "...gGWWGggGg....",
+      "...gGWWWGGWGg...",
+      "....gGWWWWGg....",
+      ".....ggggggg....",
+      "..ssssssssssss..",
+      "..SbbbbbbbbbbS..",
+      "...SbbbbbbbbS...",
+      "....SSSSSSSS....",
+      "......sbbS......",
+      "......sbbS......",
+      ".....sbbbbS.....",
+      "....SSSSSSSS...."
+    ]
+  },
+  "font": { "face": "Palatino Linotype", "height": 32, "bold": true },
+  "titleCase": true,
+  "margin": 48,
+  "background": [
+    { "type": "box", "color": "#1e3c46", "to": "#6e9696" },
+    { "type": "hills", "color": "#2c4850", "height": 40, "speed": 20, "music": 100 },
+    { "type": "lightning", "color": "#78dcd2", "count": 5, "music": 100 },
+    { "type": "fighters", "colors": ["#000000"], "spark": "#78ffe6", "spacing": 270, "bottom": 2, "music": 100 },
+    { "type": "embers", "colors": ["#ff8c32", "#ffd278"], "count": 140, "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#5a5f5a", "to": "#23282a", "opacity": 45, "left": 4, "right": 4, "top": 5, "bottom": 5 },
+    { "type": "box", "when": "held", "color": "#1e8c82", "to": "#a0fff0", "left": 4, "right": 4, "top": 5, "bottom": 5 },
+    { "type": "bevel", "when": "idle", "light": "#a0a596", "dark": "#0f1212", "thickness": 2, "left": 4, "right": 4, "top": 5, "bottom": 5 },
+    { "type": "bevel", "when": "held", "light": "#0f1212", "dark": "#e6fff5", "thickness": 2, "left": 4, "right": 4, "top": 5, "bottom": 5 },
+    { "type": "label", "color": "#000000", "down": 2 },
+    { "type": "label", "when": "idle", "color": "#f5f0dc", "to": "#b49664" },
+    { "type": "label", "when": "held", "color": "#ffffff" }
+  ],
+  "windows": {
+    "accent": "#1e6e6e", "taskbar": "#142a30", "dark": true, "pointer": "#a0fff0", "pointerLine": "#0f1212", "pitch": 50, "rows": 120, "moment": 1121,
+    "wallpaper": [
+      { "type": "box", "color": "#1e3c46", "to": "#6e9696" },
+      { "type": "hills", "color": "#2c4850", "height": 34 },
+      { "type": "lightning", "count": 3 },
+      { "type": "fighters", "colors": ["#000000"], "spark": "#78ffe6", "spacing": 210, "bottom": 2 },
+      { "type": "embers", "count": 140 }
+    ]
+  }
+}

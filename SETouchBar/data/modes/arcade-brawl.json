@@ -1,0 +1,52 @@
+{
+  "name": "Arcade Brawl",
+  "icon": {
+    "colors": { "y": "#ffdc3c", "p": "#46148c", "P": "#a050ff", "o": "#a05000", "O": "#ffb428" },
+    "pixels": [
+      "y......y......y.",
+      ".y.....y.....y..",
+      "..y.........y...",
+      "....pppppppp....",
+      "...pPPpPPpPPp...",
+      "yy.pPPpPPpPPpp..",
+      "...pPPpPPpPPpPp.",
+      "...pPPpPPpPPpPp.",
+      "...ppppppppppPp.",
+      "...pPPPPPPPPPPp.",
+      "...pPPPPPPPPPp..",
+      "y...pPPPPPPPp...",
+      ".y..ooooooooo...",
+      "....oOOOOOOOo...",
+      "....ooooooooo...",
+      "....ppppppppp..."
+    ]
+  },
+  "font": { "face": "Arial Black", "height": 26, "bold": false },
+  "margin": 44,
+  "background": [
+    { "type": "box", "color": "#5028a0", "to": "#ffa078" },
+    { "type": "hills", "color": "#8c3c96", "height": 52, "speed": 40, "music": 100 },
+    { "type": "ground", "color": "#3c1450", "marks": "#ffb428", "music": 100 },
+    { "type": "fighters", "colors": ["#ffdc3c", "#28e6c8"], "spark": "#ffffff", "spacing": 270, "bottom": 4, "music": 100 },
+    { "type": "energy", "colors": ["#a050ff", "#ffb428"], "size": 14, "music": 100 },
+    { "type": "health-bars", "color": "#50dc3c", "low": "#ff5028", "lost": "#501428", "frame": "#ffffff", "thickness": 6, "top": 3 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#1e0a3c", "radius": 8, "opacity": 56, "left": 4, "right": 4, "top": 15, "bottom": 3 },
+    { "type": "box", "when": "held", "color": "#ffdc3c", "to": "#ff7828", "radius": 8, "left": 4, "right": 4, "top": 15, "bottom": 3 },
+    { "type": "outline", "when": "idle", "color": ["#ffdc3c", "#28e6c8", "#ff78c8"], "thickness": 2, "opacity": 80, "left": 4, "right": 4, "top": 15, "bottom": 3 },
+    { "type": "label", "when": "idle", "color": "#000000", "down": 8, "music": 100 },
+    { "type": "label", "when": "idle", "color": "#ffffff", "to": "#ffe678", "down": 6, "glint": "#ffffff", "music": 100 },
+    { "type": "label", "when": "held", "color": "#46148c", "down": 6, "music": 100 }
+  ],
+  "windows": {
+    "accent": "#8c3c96", "taskbar": "#3c1450", "dark": true, "pointer": "#ffdc3c", "pointerLine": "#3c1450", "pitch": 135, "rows": 120, "moment": 205,
+    "wallpaper": [
+      { "type": "box", "color": "#5028a0", "to": "#ffa078" },
+      { "type": "hills", "color": "#8c3c96", "height": 40 },
+      { "type": "ground", "color": "#3c1450", "marks": "#ffb428" },
+      { "type": "fighters", "colors": ["#ffdc3c", "#28e6c8"], "spark": "#ffffff", "spacing": 210, "bottom": 4 },
+      { "type": "health-bars", "thickness": 6, "top": 5 }
+    ]
+  }
+}

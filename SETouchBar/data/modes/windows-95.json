@@ -1,0 +1,46 @@
+{
+  "name": "Windows 95",
+  "font": { "face": "Microsoft Sans Serif", "height": 32, "bold": false },
+  "titleCase": true,
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#ffffff", "a": "#000000", "b": "#c0c0c0", "c": "#0000a0" },
+    "pixels": [
+      "................",
+      "kkkkkkkkkkkkkkka",
+      "kbbbbbbbbbbbbbba",
+      "kbcccccccccbbbba",
+      "kbcccccccccbabba",
+      "kbcccccccccbbbba",
+      "kbbbbbbbbbbbbbba",
+      "kbkkkkkkkkkkkkba",
+      "kbkaaaaaaakkkkba",
+      "kbkkkkkkkkkkkkba",
+      "kbkaaaaaaaaakkba",
+      "kbkkkkkkkkkkkkba",
+      "kbkkkkkkkkkkkkba",
+      "kbbbbbbbbbbbbbba",
+      "aaaaaaaaaaaaaaaa",
+      "................"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#008080" },
+    { "type": "progress", "color": "#0000a0", "music": 100 },
+    { "type": "equalizer", "color": "#a8a8a8", "to": "#8c8cc8", "width": 14, "step": 5 }
+  ],
+  "keys": [
+    { "type": "box", "color": "#c0c0c0", "left": 2, "right": 2, "top": 5, "bottom": 5 },
+    { "type": "bevel", "when": "idle", "light": "#ffffff", "dark": "#404040", "thickness": 4, "left": 2, "right": 2, "top": 5, "bottom": 5 },
+    { "type": "bevel", "when": "held", "light": "#404040", "dark": "#ffffff", "thickness": 4, "left": 2, "right": 2, "top": 5, "bottom": 5 },
+    { "type": "label", "when": "idle", "color": "#000000" },
+    { "type": "label", "when": "held", "color": "#000000", "down": 2 },
+    { "type": "focus", "when": "active", "color": "#000000" }
+  ],
+  "windows": {
+    "accent": "#000080", "taskbar": "#c0c0c0", "pitch": 90, "rows": 360,
+    "wallpaper": [
+      { "type": "box", "color": "#008080" }
+    ]
+  }
+}

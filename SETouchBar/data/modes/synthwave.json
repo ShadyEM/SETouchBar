@@ -1,0 +1,45 @@
+{
+  "name": "Synthwave",
+  "font": { "face": "Impact", "height": 34, "bold": false },
+  "margin": 52,
+  "icon": {
+    "colors": { "k": "#1e0046", "a": "#ffe650", "b": "#ff8c5a", "c": "#ff3c8c", "d": "#00e6ff", "e": "#c800dc" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkaaaakkkkkk",
+      "kkkkaaaaaaaakkkk",
+      "kkkaaaaaaaaaakkk",
+      "kkbbbbbbbbbbbbkk",
+      "kkkkkkkkkkkkkkkk",
+      "kcccccccccccccck",
+      "kkkkkkkkkkkkkkkk",
+      "kcccccccccccccck",
+      "kkkkkkkkkkkkkkkk",
+      "dddddddddddddddd",
+      "kkekkkekkekkkekk",
+      "kkkkkekkkkekkkkk",
+      "kdddeddddddedddk",
+      ".kkekkkkkkkkekk."
+    ]
+  },
+  "background": [
+    { "type": "sunset", "music": 100 },
+    { "type": "grid", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#0f0028", "left": 6, "right": 6, "top": 5, "bottom": 5, "opacity": 67 },
+    { "type": "box", "when": "held", "color": ["#ff50dc", "#00f0ff"], "left": 6, "right": 6, "top": 5, "bottom": 5 },
+    { "type": "outline", "color": ["#ff50dc", "#00f0ff"], "left": 4, "right": 4, "top": 3, "bottom": 3, "opacity": 41 },
+    { "type": "outline", "color": ["#ff50dc", "#00f0ff"], "left": 6, "right": 6, "top": 5, "bottom": 5 },
+    { "type": "label", "when": "idle", "color": "#ffffff", "to": ["#ff50dc", "#00f0ff"], "left": 14, "right": 14, "music": 100 },
+    { "type": "label", "when": "held", "color": "#140032", "left": 14, "right": 14, "music": 100 }
+  ],
+  "windows": {
+    "accent": "#c81ea0", "taskbar": "#1e0046", "dark": true, "pointer": "#00f0ff", "pointerLine": "#1e0046", "sound": "soft", "pitch": 85, "rows": 360, "moment": 10,
+    "wallpaper": [
+      { "type": "sunset", "size": 26 },
+      { "type": "grid" }
+    ]
+  }
+}

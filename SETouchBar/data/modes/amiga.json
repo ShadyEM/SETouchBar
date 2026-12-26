@@ -1,0 +1,49 @@
+{
+  "name": "Amiga",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#e61414", "a": "#ffffff" },
+    "pixels": [
+      "................",
+      "....kkakkaak....",
+      "...aakkaaakka...",
+      "..aakkkaaakkaa..",
+      ".akkaaakkkaaaka.",
+      ".kkaaaakkkaaakk.",
+      ".kkaaaakkkaaakk.",
+      ".kkaaaakkkaaakk.",
+      ".aakkkkaaakkkaa.",
+      ".aakkkkaaakkkaa.",
+      ".aakkkkaaakkkaa.",
+      ".kaakkkaaakkkak.",
+      "..kkaaakkkaakk..",
+      "...kkaakkkaak...",
+      "....aakaakka....",
+      "................"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#0055aa" },
+    { "type": "copper-bars", "count": 3, "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#0055aa", "left": 4, "right": 4, "top": 7, "bottom": 7 },
+    { "type": "box", "when": "held", "color": "#ff8800", "left": 4, "right": 4, "top": 7, "bottom": 7 },
+    { "type": "bevel", "when": "idle", "light": "#ffffff", "dark": "#000000", "left": 4, "right": 4, "top": 7, "bottom": 7 },
+    { "type": "bevel", "when": "held", "light": "#000000", "dark": "#ffffff", "left": 4, "right": 4, "top": 7, "bottom": 7 },
+    { "type": "label", "when": "idle", "color": "#ffffff", "music": 100 },
+    { "type": "label", "when": "held", "color": "#000000", "music": 100 }
+  ],
+  "front": [
+    { "type": "ball", "colors": ["#ffffff", "#e61414"], "music": 100 }
+  ],
+  "windows": {
+    "accent": "#0055aa", "taskbar": "#003c78", "pointer": "#e61414", "pointerLine": "#000000", "pitch": 100, "rows": 120, "moment": 436,
+    "wallpaper": [
+      { "type": "box", "color": "#0055aa" },
+      { "type": "copper-bars", "count": 3 },
+      { "type": "ball" }
+    ]
+  }
+}

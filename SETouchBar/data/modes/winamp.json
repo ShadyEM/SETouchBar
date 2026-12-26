@@ -1,0 +1,55 @@
+{
+  "name": "Winamp",
+  "font": { "face": "Arial Narrow", "height": 34, "bold": true },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#ceb260", "a": "#000000", "b": "#f01e00", "c": "#e6dc00", "d": "#00c800" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kaaaaaaaaaaaaaak",
+      "kaaaaabaaaaaaaak",
+      "kaaaaabaaaaaaaak",
+      "kaaaaacaaacaaaak",
+      "kaaacacaaacaaaak",
+      "kaaacacacacaaaak",
+      "kaaacacacacaaaak",
+      "kaaadadadadaaaak",
+      "kadadadadadaaaak",
+      "kadadadadadadaak",
+      "kadadadadadadaak",
+      "kadadadadadadaak",
+      "kadadadadadadaak",
+      "kaaaaaaaaaaaaaak",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#4a4a68", "to": "#1e1e2e" },
+    { "type": "box", "color": "#ceb260", "top": 1, "bottom": 58 },
+    { "type": "box", "color": "#826c34", "top": 58, "bottom": 1 },
+    { "type": "box", "color": "#ceb260", "top": 3, "bottom": 56 },
+    { "type": "box", "color": "#826c34", "top": 56, "bottom": 3 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#000000", "left": 4, "right": 4, "top": 6, "bottom": 6 },
+    { "type": "box", "when": "held", "color": "#003c00", "left": 4, "right": 4, "top": 6, "bottom": 6 },
+    { "type": "bevel", "light": "#12121c", "dark": "#787896", "thickness": 2, "left": 4, "right": 4, "top": 6, "bottom": 6 },
+    { "type": "analyzer", "when": "idle", "opacity": 51, "music": 100 },
+    { "type": "analyzer", "when": "held", "opacity": 78, "music": 100 },
+    { "type": "label", "when": "idle", "color": "#00ff28", "music": 100 },
+    { "type": "label", "when": "held", "color": "#ffffff", "music": 100 }
+  ],
+  "border": [
+    { "type": "box", "color": "#4a4a68", "to": "#1e1e2e" },
+    { "type": "equalizer", "color": "#00c800", "to": "#f01e00", "width": 10, "step": 4 },
+    { "type": "progress", "color": "#ceb260", "thickness": 3, "music": 100 }
+  ],
+  "windows": {
+    "accent": "#3c3c5a", "taskbar": "#23233a", "dark": true, "pointer": "#ceb260", "pitch": 80, "rows": 240,
+    "wallpaper": [
+      { "type": "box", "color": "#0a0a10", "to": "#1e1e2e" },
+      { "type": "equalizer", "color": "#00c800", "to": "#f01e00", "width": 14, "step": 5, "opacity": 85 },
+      { "type": "scanlines", "step": 5, "opacity": 60 }
+    ]
+  }
+}

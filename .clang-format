@@ -1,0 +1,25 @@
+Language: Cpp
+BasedOnStyle: Microsoft
+Standard: c++17
+IndentWidth: 4
+TabWidth: 4
+UseTab: ForIndentation
+ColumnLimit: 150
+BreakBeforeBraces: Allman
+InsertBraces: true
+SpacesInParens: Custom
+SpacesInParensOptions: { InConditionalStatements: true, InCStyleCasts: false, InEmptyParentheses: false, Other: true }
+Cpp11BracedListStyle: false
+PointerAlignment: Left
+AccessModifierOffset: -4
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortLambdasOnASingleLine: Inline
+AllowShortEnumsOnASingleLine: false
+AlwaysBreakTemplateDeclarations: Yes
+NamespaceIndentation: None
+SeparateDefinitionBlocks: Always
+SortIncludes: Never

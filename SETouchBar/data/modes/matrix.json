@@ -1,0 +1,43 @@
+{
+  "name": "Matrix",
+  "font": { "face": "Consolas", "height": 34, "bold": true },
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#001400", "a": "#007820", "b": "#00e63c", "c": "#c8ffc8" },
+    "pixels": [
+      ".kkkkkkkkkkkkaa.",
+      "kkkkkkkaakkkkaak",
+      "kkkkkkkaakkkkaak",
+      "kaakkkkkkkkkkaak",
+      "kaakkkkaakaakkkk",
+      "kaakkkkbbkaakbbk",
+      "kaakaakcckaakcck",
+      "kkkkkkkkkkkkkkkk",
+      "kbbkaakkkkaakkkk",
+      "kbbkaakkkkaakkkk",
+      "kcckaakkkkbbkkkk",
+      "kkkkbbkkkkbbkkkk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkcckkkkcckkkk",
+      "kkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" },
+    { "type": "code-rain", "color": "#00e63c", "head": "#c8ffc8", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#000000", "left": 6, "right": 6, "top": 6, "bottom": 6, "opacity": 73 },
+    { "type": "box", "when": "held", "color": "#00ff46", "left": 6, "right": 6, "top": 6, "bottom": 6 },
+    { "type": "label", "when": "idle", "color": "#96ffaa" },
+    { "type": "label", "when": "held", "color": "#000000" }
+  ],
+  "windows": {
+    "accent": "#007a20", "taskbar": "#001e08", "dark": true, "pointer": "#00e63c", "sound": "soft", "pitch": 60, "rows": 360, "moment": 300,
+    "wallpaper": [
+      { "type": "box", "color": "#000000" },
+      { "type": "code-rain" }
+    ]
+  }
+}

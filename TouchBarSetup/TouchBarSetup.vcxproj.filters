@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="header">
+      <UniqueIdentifier>{1ee049c0-7bbd-57c0-a0d6-2f611b0ddf0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{72326ab5-58d8-5a28-bf79-13174670b4f5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\SESetupDevice.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SETouchBarSetup.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClCompile Include="source\SESetupDevice.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SETouchBarSetup.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TouchBarSetup.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

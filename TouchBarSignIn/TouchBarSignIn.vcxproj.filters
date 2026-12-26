@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="header">
+      <UniqueIdentifier>{e0fb2964-b6d4-5c97-9233-1643b7b882ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{8fb918b4-7164-5a7e-b2cb-fbdbfb28f8bc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\SESignInKeys.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SESignInScreen.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="header\SESignInService.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClCompile Include="source\SESignInKeys.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SESignInScreen.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="source\SESignInService.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TouchBarSignIn.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

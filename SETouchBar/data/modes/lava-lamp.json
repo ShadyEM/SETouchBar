@@ -1,0 +1,42 @@
+{
+  "name": "Lava Lamp",
+  "font": { "face": "Comic Sans MS", "height": 32, "bold": true },
+  "titleCase": true,
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#b4b4c8", "a": "#82005a", "b": "#ffd23c", "c": "#ff6e1e" },
+    "pixels": [
+      "......kkkk......",
+      "......kkkk......",
+      ".....aaaaaa.....",
+      ".....aabcaa.....",
+      ".....aaccaa.....",
+      ".....aacaaa.....",
+      "....aabccaaa....",
+      "....aacccaaa....",
+      "....aaaaaaaa....",
+      "...aaaaabccaa...",
+      "...aaccccccaa...",
+      "...aaccccccaa...",
+      "....kkkkkkkk....",
+      ".....kkkkkk.....",
+      ".....kkkkkk.....",
+      "....kkkkkkkk...."
+    ]
+  },
+  "background": [
+    { "type": "lava", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#fffac8", "to": "#ffc850", "radius": 22, "left": 5, "right": 5, "top": 5, "bottom": 5 },
+    { "type": "label", "color": "#320032", "down": 3 },
+    { "type": "label", "when": "idle", "color": "#ffffff" },
+    { "type": "label", "when": "held", "color": "#82003c" }
+  ],
+  "windows": {
+    "accent": "#c81e50", "taskbar": "#3c005a", "dark": true, "pointer": "#ffd23c", "pointerLine": "#3c005a", "sound": "soft", "pitch": 65, "rows": 480, "moment": 200,
+    "wallpaper": [
+      { "type": "lava" }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Amber Terminal",
+  "font": { "face": "Courier New", "height": 36, "bold": true },
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#786e5a", "a": "#1a0d00", "b": "#ffb000", "c": "#784600" },
+    "pixels": [
+      "................",
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      "kkaaaaaaaaaaaakk",
+      "kkabaaaaaaaaaakk",
+      "kkaabaaaaaaaaakk",
+      "kkabaabbbbaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkaccccccccaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkk.",
+      ".....kkkkkk.....",
+      "...kkkkkkkkkk...",
+      "................"
+    ]
+  },
+  "background": [
+    { "type": "beam", "color": "#1a0d00", "beam": "#6e3e00", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#ffb000", "left": 8, "right": 8, "top": 6, "bottom": 6 },
+    { "type": "label", "when": "idle", "color": "#5a3200", "down": -4 },
+    { "type": "label", "when": "idle", "color": "#5a3200", "down": 4 },
+    { "type": "divider", "when": "idle", "color": "#784600", "thickness": 2, "top": 14, "bottom": 14 },
+    { "type": "label", "when": "idle", "color": "#ffb000" },
+    { "type": "label", "when": "held", "color": "#281400" },
+    { "type": "scanlines", "color": "#000000", "opacity": 43 }
+  ],
+  "windows": {
+    "accent": "#8a4a00", "taskbar": "#2a1500", "dark": true, "pointer": "#ffb000", "sound": "beep", "pitch": 55, "rows": 360, "moment": 300,
+    "wallpaper": [
+      { "type": "box", "color": "#120900" },
+      { "type": "code-rain", "color": "#6e3e00", "head": "#ffb000" },
+      { "type": "scanlines", "opacity": 30 }
+    ]
+  }
+}

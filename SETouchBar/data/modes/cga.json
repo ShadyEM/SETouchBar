@@ -1,0 +1,43 @@
+{
+  "name": "CGA",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#55ffff", "a": "#000000", "b": "#ff55ff", "c": "#ffffff" },
+    "pixels": [
+      "kkkkaaaabbbbcccc",
+      "kkkaaaabbbbcccck",
+      "kkaaaabbbbcccckk",
+      "kaaaabbbbcccckkk",
+      "aaaabbbbcccckkkk",
+      "aaabbbbcccckkkka",
+      "aabbbbcccckkkkaa",
+      "abbbbcccckkkkaaa",
+      "bbbbcccckkkkaaaa",
+      "bbbcccckkkkaaaab",
+      "bbcccckkkkaaaabb",
+      "bcccckkkkaaaabbb",
+      "cccckkkkaaaabbbb",
+      "ccckkkkaaaabbbbc",
+      "cckkkkaaaabbbbcc",
+      "ckkkkaaaabbbbccc"
+    ]
+  },
+  "background": [
+    { "type": "diagonals", "colors": ["#55ffff", "#ff55ff"], "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#000000", "left": 4, "right": 4, "top": 8, "bottom": 8 },
+    { "type": "box", "when": "held", "color": ["#55ffff", "#ff55ff", "#ffffff"], "left": 4, "right": 4, "top": 8, "bottom": 8 },
+    { "type": "label", "when": "idle", "color": ["#55ffff", "#ff55ff", "#ffffff"], "music": 100 },
+    { "type": "label", "when": "held", "color": "#000000", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#aa00aa", "taskbar": "#000000", "dark": true, "pointer": "#55ffff", "pitch": 70, "rows": 180, "emblem": 40,
+    "wallpaper": [
+      { "type": "diagonals", "size": 10 },
+      { "type": "box", "color": "#000000", "left": 20, "right": 20, "top": 20, "bottom": 20 },
+      { "type": "outline", "color": "#ffffff", "thickness": 1, "left": 24, "right": 24, "top": 24, "bottom": 24 }
+    ]
+  }
+}

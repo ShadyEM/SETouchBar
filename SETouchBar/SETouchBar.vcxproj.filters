@@ -1,0 +1,412 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="data">
+      <UniqueIdentifier>{68e9c926-9263-5aae-b735-05c36f753ac4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="data\modes">
+      <UniqueIdentifier>{f7804fc8-6708-530b-a763-edfe3aa51064}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header">
+      <UniqueIdentifier>{30ba3436-6f4b-544f-8031-bd691ab08606}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\App">
+      <UniqueIdentifier>{ff43fd9c-55dd-5088-aeb1-098aa48a83bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\App\Windows">
+      <UniqueIdentifier>{7d2302f7-d55c-51d4-aae8-f0c05df32497}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Apps">
+      <UniqueIdentifier>{e6cd786f-c7e8-5001-9563-d19d4596fca8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Bar">
+      <UniqueIdentifier>{9b645452-0ce1-589b-acce-fc1161737967}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Bar\Windows">
+      <UniqueIdentifier>{2b4ae04b-403f-5a94-a652-553d970063ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Drawing">
+      <UniqueIdentifier>{6a00db4d-6ac7-58c2-bfe3-8b2af55993b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Layers">
+      <UniqueIdentifier>{429b5e16-a507-5897-b1b2-3911565db2cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Modes">
+      <UniqueIdentifier>{eab3854d-51da-53be-9a50-33f25508cb5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Music">
+      <UniqueIdentifier>{a454c77c-43fa-581b-a269-c945700c570d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Text">
+      <UniqueIdentifier>{1960f9d9-a2e8-58bd-a3f8-d75da5c31b82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\Text\Windows">
+      <UniqueIdentifier>{29d8d41b-3ffd-51ce-8eef-29f4c23fdfde}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{6c412ba7-576c-510f-a2e6-5efd717358cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\App">
+      <UniqueIdentifier>{44aa79c9-358e-59a5-8ced-62becbe5bd60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\App\Windows">
+      <UniqueIdentifier>{3f9715b3-0b0c-5234-9e1d-901d9ebe2e71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Apps">
+      <UniqueIdentifier>{220b478a-a974-56a8-a8f0-58ae4e9cd196}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Bar">
+      <UniqueIdentifier>{df2c3706-3bb0-57fd-b1a1-d9b168864155}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Bar\Windows">
+      <UniqueIdentifier>{e31c9230-3e12-5fbe-835a-cef5bc6906a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Layers">
+      <UniqueIdentifier>{0ea85d35-c649-5611-807b-8d304d7a8fcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Modes">
+      <UniqueIdentifier>{0407938c-1949-5055-87a2-46e2fbcb4408}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Modes\Windows">
+      <UniqueIdentifier>{756eeb82-3d2e-5225-9838-6cfbb73a4dfb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Music">
+      <UniqueIdentifier>{98dc55ab-bf30-5409-b444-51b0aa50110b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Music\Windows">
+      <UniqueIdentifier>{6b77880e-1c8c-52cc-89ea-296a44e74806}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Text">
+      <UniqueIdentifier>{8ddf20b3-a7d4-5ff6-b47c-cfc21bab9038}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\Text\Windows">
+      <UniqueIdentifier>{ddc597fa-6612-53fb-9e94-62f15b23e6ac}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\App\Windows\SEAppProcess.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEMainWindow.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEModeEditor.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEModeEditorTools.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEWindowsHelpers.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEWindowsLook.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\App\Windows\SEWindowsLookFiles.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Apps\SEAppProfiles.h">
+      <Filter>header\Apps</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEBarController.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEBarKeys.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEBarScreen.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEBarSession.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEBarSurface.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEClock.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEComputer.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\SEKeyCode.h">
+      <Filter>header\Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\Windows\SEScreenBorder.h">
+      <Filter>header\Bar\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\Windows\SEScreenStrip.h">
+      <Filter>header\Bar\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Bar\Windows\SETouchBarSurface.h">
+      <Filter>header\Bar\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Drawing\SECanvas.h">
+      <Filter>header\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Drawing\SERing.h">
+      <Filter>header\Drawing</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SEComputerLayers.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SEGameLayers.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SEKeyLayers.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SELayer.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SELayerTools.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SELayerTypes.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SESceneryLayers.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Layers\SEShapeLayers.h">
+      <Filter>header\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Modes\SEBuiltInModes.h">
+      <Filter>header\Modes</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Modes\SEJson.h">
+      <Filter>header\Modes</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Modes\SEModeLibrary.h">
+      <Filter>header\Modes</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Modes\SEModeStyle.h">
+      <Filter>header\Modes</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Music\SEMusicAnalyzer.h">
+      <Filter>header\Music</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Music\SEMusicFrame.h">
+      <Filter>header\Music</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Music\SENowPlaying.h">
+      <Filter>header\Music</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Music\SESoundCapture.h">
+      <Filter>header\Music</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Text\SEFont.h">
+      <Filter>header\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Text\SEPixelFont.h">
+      <Filter>header\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Text\SEText.h">
+      <Filter>header\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="header\Text\Windows\SEUnicode.h">
+      <Filter>header\Text\Windows</Filter>
+    </ClInclude>
+    <ClCompile Include="source\App\Windows\SEAppProcess.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEMainWindow.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEModeEditor.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEModeEditorDocument.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEModeEditorIcon.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEModeEditorLayers.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEModeEditorTools.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SETouchBarApp.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEWindowsHelpers.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEWindowsLook.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEWindowsLookFiles.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Apps\SEAppProfiles.cpp">
+      <Filter>source\Apps</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\SEBarController.cpp">
+      <Filter>source\Bar</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\SEBarKeys.cpp">
+      <Filter>source\Bar</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\SEBarScreen.cpp">
+      <Filter>source\Bar</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\SEBarSession.cpp">
+      <Filter>source\Bar</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\Windows\SEComputer.cpp">
+      <Filter>source\Bar\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\Windows\SEScreenBorder.cpp">
+      <Filter>source\Bar\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\Windows\SEScreenStrip.cpp">
+      <Filter>source\Bar\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Bar\Windows\SETouchBarSurface.cpp">
+      <Filter>source\Bar\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SEComputerLayers.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SEGameLayers.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SEKeyLayers.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SELayerTools.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SELayerTypes.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SESceneryLayers.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Layers\SEShapeLayers.cpp">
+      <Filter>source\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Modes\SEJson.cpp">
+      <Filter>source\Modes</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Modes\SEModeLibrary.cpp">
+      <Filter>source\Modes</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Modes\SEModeStyle.cpp">
+      <Filter>source\Modes</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Modes\Windows\SEBuiltInModes.cpp">
+      <Filter>source\Modes\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Music\SEMusicAnalyzer.cpp">
+      <Filter>source\Music</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Music\Windows\SENowPlaying.cpp">
+      <Filter>source\Music\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Music\Windows\SESoundCapture.cpp">
+      <Filter>source\Music\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Text\SEText.cpp">
+      <Filter>source\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Text\Windows\SEFont.cpp">
+      <Filter>source\Text\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Text\Windows\SEUnicode.cpp">
+      <Filter>source\Text\Windows</Filter>
+    </ClCompile>
+    <ResourceCompile Include="data\SETouchBar.rc">
+      <Filter>data</Filter>
+    </ResourceCompile>
+    <None Include="data\apps.ini">
+      <Filter>data</Filter>
+    </None>
+    <None Include="data\modes\README.md">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\amber-terminal.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\amiga.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\arcade-brawl.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\arcade-maze.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\cga.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\classic-mac.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\commodore-64.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\falling-blocks.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\fire.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\game-boy.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\icq.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\invaders.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\lava-lamp.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\matrix.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\ms-dos.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\plain.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\plasma.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\shadow-arena.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\snake-phone.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\spectrum.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\starfield.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\synthwave.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\teletext.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\winamp.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\windows-95.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\windows-messenger.json">
+      <Filter>data\modes</Filter>
+    </None>
+    <None Include="data\modes\windows-xp.json">
+      <Filter>data\modes</Filter>
+    </None>
+  </ItemGroup>
+</Project>

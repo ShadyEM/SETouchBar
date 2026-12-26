@@ -1,0 +1,46 @@
+{
+  "name": "Invaders",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#ff50ff", "c": "#ffc8ff", "w": "#ffffff", "a": "#ffff00", "b": "#00ff00" },
+    "pixels": [
+      "................",
+      "......cccc......",
+      ".....cccccc.....",
+      ".....cccccc.....",
+      "..kkkkkkkkkkkk..",
+      ".kkwkkwkkwkkwkk.",
+      "..kkkkkkkkkkkk..",
+      ".....kkkkkk.....",
+      "................",
+      ".......aa.......",
+      "................",
+      ".......bb.......",
+      "......bbbb......",
+      ".....bbbbbb.....",
+      "....bbbbbbbb....",
+      "......a..a......"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" },
+    { "type": "twinkle", "music": 100 },
+    { "type": "saucers", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "key", "left": 5, "right": 5, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "idle", "color": "#000000", "left": 5, "right": 5, "top": 4, "bottom": 4, "opacity": 75 },
+    { "type": "outline", "when": "idle", "color": "key", "thickness": 2, "left": 5, "right": 5, "top": 4, "bottom": 4, "opacity": 59 },
+    { "type": "label", "when": "held", "color": "#000000", "music": 100 },
+    { "type": "label", "when": "idle", "color": "key", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#00a000", "taskbar": "#000000", "dark": true, "pointer": "#00ff00", "pitch": 85, "rows": 200, "moment": 640,
+    "wallpaper": [
+      { "type": "box", "color": "#000000" },
+      { "type": "twinkle", "count": 400 },
+      { "type": "saucers" }
+    ]
+  }
+}

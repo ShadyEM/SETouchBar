@@ -1,0 +1,46 @@
+{
+  "name": "Windows Messenger",
+  "font": { "face": "Tahoma", "height": 30, "bold": true },
+  "titleCase": true,
+  "margin": 64,
+  "icon": {
+    "colors": { "k": "#3c82e6", "a": "#8cb8ff", "b": "#46b432", "c": "#96e682" },
+    "pixels": [
+      "................",
+      "................",
+      ".........kkkk...",
+      ".........akkk...",
+      "....bbb.kkkkkk..",
+      "...bcbbb.kkkk...",
+      "...bbbbb.kkkk...",
+      "...bbbbbkkkkkk..",
+      "....bbbkaakkkkk.",
+      "..bbbbbbkkkkkkk.",
+      ".bccbbbbbkkkkkk.",
+      ".bbbbbbbbkkkkkk.",
+      ".bbbbbbbbkkkkkk.",
+      ".bbbbbbbbkkkkkk.",
+      ".bbbbbbbb.......",
+      ".bbbbbbbb......."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#78b4f0", "to": "#e2f2ff" },
+    { "type": "drift", "color": "#ffffff", "opacity": 35, "music": 100 },
+    { "type": "equalizer", "color": "#78aaf0", "to": "#a0dc78", "width": 10, "step": 3, "opacity": 45 }
+  ],
+  "keys": [
+    { "type": "box", "color": "#326ebe", "radius": 12, "left": 3, "right": 3, "top": 3, "bottom": 3 },
+    { "type": "box", "when": "idle", "color": "#fafdff", "to": "#b0d4f6", "radius": 10, "left": 5, "right": 5, "top": 5, "bottom": 5 },
+    { "type": "box", "when": "held", "color": "#ffd678", "to": "#ff8c14", "radius": 10, "left": 5, "right": 5, "top": 5, "bottom": 5 },
+    { "type": "buddy", "colors": ["#46b432", "#3c82e6"], "music": 100 },
+    { "type": "label", "color": "#0a3278", "left": 43, "right": 11 }
+  ],
+  "windows": {
+    "accent": "#326ebe", "taskbar": "#3c82e6", "sound": "soft", "pitch": 125, "rows": 360, "emblem": 30,
+    "wallpaper": [
+      { "type": "box", "color": "#5a9ce6", "to": "#e2f2ff" },
+      { "type": "drift", "opacity": 45 }
+    ]
+  }
+}

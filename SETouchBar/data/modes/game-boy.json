@@ -1,0 +1,48 @@
+{
+  "name": "Game Boy",
+  "font": { "face": "pixel" },
+  "margin": 40,
+  "icon": {
+    "colors": { "k": "#c4c4bc", "a": "#505060", "b": "#9bbc0f", "c": "#306230", "d": "#0f380f", "e": "#202028", "f": "#a01450" },
+    "pixels": [
+      "...kkkkkkkkkk...",
+      "..kaaaaaaaaaak..",
+      "..kabbbbbbbbak..",
+      "..kabbbbbccbak..",
+      "..kabbbbbccbak..",
+      "..kabdddbbbbak..",
+      "..kabdddbbbbak..",
+      "..kabbbbbbbbak..",
+      "..kaaaaaaaaaak..",
+      "..kkkkkkkkkkkk..",
+      "..kkkekkkkkffk..",
+      "..kkeeekkkkffk..",
+      "..kkkekkkffkkk..",
+      "..kkkkkkkffkkk..",
+      "..kkkkkkkkkkkk..",
+      "...kkkkkkkkkk..."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#9bbc0f" },
+    { "type": "hills", "color": "#8bac0f", "music": 100 },
+    { "type": "clouds", "color": "#ffffff", "music": 100 },
+    { "type": "ground", "color": "#0f380f", "marks": "#306230", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#0f380f", "left": 8, "right": 8, "top": 4, "bottom": 12 },
+    { "type": "divider", "color": "#306230", "thickness": 4, "top": 4, "bottom": 12 },
+    { "type": "label", "when": "held", "color": "#9bbc0f", "down": -10 },
+    { "type": "label", "when": "idle active", "color": "#0f380f", "down": -10 },
+    { "type": "label", "when": "calm", "color": "#0f380f", "down": -6 }
+  ],
+  "windows": {
+    "accent": "#306230", "taskbar": "#0f380f", "pointer": "#0f380f", "pointerLine": "#9bbc0f", "pitch": 150, "rows": 144,
+    "wallpaper": [
+      { "type": "box", "color": "#9bbc0f" },
+      { "type": "hills", "color": "#8bac0f", "height": 40 },
+      { "type": "clouds", "opacity": 45 },
+      { "type": "ground", "color": "#0f380f", "marks": "#306230" }
+    ]
+  }
+}

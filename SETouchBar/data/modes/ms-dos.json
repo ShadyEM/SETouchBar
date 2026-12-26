@@ -1,0 +1,53 @@
+{
+  "name": "MS-DOS",
+  "font": { "face": "Consolas", "height": 34, "bold": true },
+  "margin": 52,
+  "icon": {
+    "colors": { "k": "#00aaaa", "a": "#0000aa", "b": "#ffff55", "c": "#ffffff" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kaaaaaaaaaaaaaak",
+      "kaaaaaaaaaaaaaak",
+      "kabbaaaaaabaaaak",
+      "kbaababaaabaaaak",
+      "kbaaaaaaaaabaaak",
+      "kbaaaaaaaaabaaak",
+      "kbaababaaaaabaak",
+      "kabbaaaaaaaabaak",
+      "kaaaaaaaaaaaaaak",
+      "kaaaaaaaaaaaaaak",
+      "kcccccaaaaaaaaak",
+      "kcccccaaaaaaaaak",
+      "kaaaaaaaaaaaaaak",
+      "kaaaaaaaaaaaaaak",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#0000aa" },
+    { "type": "equalizer", "color": "#0000d0", "to": "#5555ff", "width": 14, "step": 6 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#ffff55", "left": 6, "right": 6, "top": 8, "bottom": 8 },
+    { "type": "outline", "color": "#00aaaa", "left": 6, "right": 6, "top": 4, "bottom": 4 },
+    { "type": "outline", "color": "#00aaaa", "left": 11, "right": 11, "top": 9, "bottom": 9 },
+    { "type": "label", "when": "idle", "color": ["#ffff55", "#00aaaa"], "left": 18, "right": 18 },
+    { "type": "label", "when": "held", "color": "#0000aa", "left": 18, "right": 18 },
+    { "type": "underline", "color": "#ffffff", "music": 100 }
+  ],
+  "border": [
+    { "type": "box", "color": "#0000aa" },
+    { "type": "equalizer", "color": "#0000d0", "to": "#5555ff", "width": 14, "step": 6 },
+    { "type": "progress", "color": "#ffff55", "thickness": 4, "music": 100 },
+    { "type": "box", "color": "#00aaaa", "top": 12, "bottom": 46 },
+    { "type": "box", "color": "#00aaaa", "top": 46, "bottom": 12 }
+  ],
+  "windows": {
+    "accent": "#0000aa", "taskbar": "#000080", "dark": true, "pointer": "#ffff55", "pitch": 60, "rows": 240, "emblem": 40,
+    "wallpaper": [
+      { "type": "box", "color": "#0000aa" },
+      { "type": "outline", "color": "#00aaaa", "thickness": 2, "left": 8, "right": 8, "top": 8, "bottom": 32 },
+      { "type": "outline", "color": "#00aaaa", "thickness": 2, "left": 13, "right": 13, "top": 13, "bottom": 37 }
+    ]
+  }
+}

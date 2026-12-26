@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\App\Windows\SEAppProcess.h" />
+    <ClInclude Include="header\App\Windows\SEMainWindow.h" />
+    <ClInclude Include="header\App\Windows\SEModeEditor.h" />
+    <ClInclude Include="header\App\Windows\SEModeEditorTools.h" />
+    <ClInclude Include="header\App\Windows\SEWindowsHelpers.h" />
+    <ClInclude Include="header\App\Windows\SEWindowsLook.h" />
+    <ClInclude Include="header\App\Windows\SEWindowsLookFiles.h" />
+    <ClInclude Include="header\Apps\SEAppProfiles.h" />
+    <ClInclude Include="header\Bar\SEBarController.h" />
+    <ClInclude Include="header\Bar\SEBarKeys.h" />
+    <ClInclude Include="header\Bar\SEBarScreen.h" />
+    <ClInclude Include="header\Bar\SEBarSession.h" />
+    <ClInclude Include="header\Bar\SEBarSurface.h" />
+    <ClInclude Include="header\Bar\SEClock.h" />
+    <ClInclude Include="header\Bar\SEComputer.h" />
+    <ClInclude Include="header\Bar\SEKeyCode.h" />
+    <ClInclude Include="header\Bar\Windows\SEScreenBorder.h" />
+    <ClInclude Include="header\Bar\Windows\SEScreenStrip.h" />
+    <ClInclude Include="header\Bar\Windows\SETouchBarSurface.h" />
+    <ClInclude Include="header\Drawing\SECanvas.h" />
+    <ClInclude Include="header\Drawing\SERing.h" />
+    <ClInclude Include="header\Layers\SEComputerLayers.h" />
+    <ClInclude Include="header\Layers\SEGameLayers.h" />
+    <ClInclude Include="header\Layers\SEKeyLayers.h" />
+    <ClInclude Include="header\Layers\SELayer.h" />
+    <ClInclude Include="header\Layers\SELayerTools.h" />
+    <ClInclude Include="header\Layers\SELayerTypes.h" />
+    <ClInclude Include="header\Layers\SESceneryLayers.h" />
+    <ClInclude Include="header\Layers\SEShapeLayers.h" />
+    <ClInclude Include="header\Modes\SEBuiltInModes.h" />
+    <ClInclude Include="header\Modes\SEJson.h" />
+    <ClInclude Include="header\Modes\SEModeLibrary.h" />
+    <ClInclude Include="header\Modes\SEModeStyle.h" />
+    <ClInclude Include="header\Music\SEMusicAnalyzer.h" />
+    <ClInclude Include="header\Music\SEMusicFrame.h" />
+    <ClInclude Include="header\Music\SENowPlaying.h" />
+    <ClInclude Include="header\Music\SESoundCapture.h" />
+    <ClInclude Include="header\Text\SEFont.h" />
+    <ClInclude Include="header\Text\SEPixelFont.h" />
+    <ClInclude Include="header\Text\SEText.h" />
+    <ClInclude Include="header\Text\Windows\SEUnicode.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\App\Windows\SEAppProcess.cpp" />
+    <ClCompile Include="source\App\Windows\SEMainWindow.cpp" />
+    <ClCompile Include="source\App\Windows\SEModeEditor.cpp" />
+    <ClCompile Include="source\App\Windows\SEModeEditorDocument.cpp" />
+    <ClCompile Include="source\App\Windows\SEModeEditorIcon.cpp" />
+    <ClCompile Include="source\App\Windows\SEModeEditorLayers.cpp" />
+    <ClCompile Include="source\App\Windows\SEModeEditorTools.cpp" />
+    <ClCompile Include="source\App\Windows\SETouchBarApp.cpp" />
+    <ClCompile Include="source\App\Windows\SEWindowsHelpers.cpp" />
+    <ClCompile Include="source\App\Windows\SEWindowsLook.cpp" />
+    <ClCompile Include="source\App\Windows\SEWindowsLookFiles.cpp" />
+    <ClCompile Include="source\Apps\SEAppProfiles.cpp" />
+    <ClCompile Include="source\Bar\SEBarController.cpp" />
+    <ClCompile Include="source\Bar\SEBarKeys.cpp" />
+    <ClCompile Include="source\Bar\SEBarScreen.cpp" />
+    <ClCompile Include="source\Bar\SEBarSession.cpp" />
+    <ClCompile Include="source\Bar\Windows\SEComputer.cpp" />
+    <ClCompile Include="source\Bar\Windows\SEScreenBorder.cpp" />
+    <ClCompile Include="source\Bar\Windows\SEScreenStrip.cpp" />
+    <ClCompile Include="source\Bar\Windows\SETouchBarSurface.cpp" />
+    <ClCompile Include="source\Layers\SEComputerLayers.cpp" />
+    <ClCompile Include="source\Layers\SEGameLayers.cpp" />
+    <ClCompile Include="source\Layers\SEKeyLayers.cpp" />
+    <ClCompile Include="source\Layers\SELayerTools.cpp" />
+    <ClCompile Include="source\Layers\SELayerTypes.cpp" />
+    <ClCompile Include="source\Layers\SESceneryLayers.cpp" />
+    <ClCompile Include="source\Layers\SEShapeLayers.cpp" />
+    <ClCompile Include="source\Modes\SEJson.cpp" />
+    <ClCompile Include="source\Modes\SEModeLibrary.cpp" />
+    <ClCompile Include="source\Modes\SEModeStyle.cpp" />
+    <ClCompile Include="source\Modes\Windows\SEBuiltInModes.cpp" />
+    <ClCompile Include="source\Music\SEMusicAnalyzer.cpp" />
+    <ClCompile Include="source\Music\Windows\SENowPlaying.cpp" />
+    <ClCompile Include="source\Music\Windows\SESoundCapture.cpp" />
+    <ClCompile Include="source\Text\SEText.cpp" />
+    <ClCompile Include="source\Text\Windows\SEFont.cpp" />
+    <ClCompile Include="source\Text\Windows\SEUnicode.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\SETouchBar.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="data\apps.ini" />
+    <None Include="data\modes\README.md" />
+    <None Include="data\modes\amber-terminal.json" />
+    <None Include="data\modes\amiga.json" />
+    <None Include="data\modes\arcade-brawl.json" />
+    <None Include="data\modes\arcade-maze.json" />
+    <None Include="data\modes\cga.json" />
+    <None Include="data\modes\classic-mac.json" />
+    <None Include="data\modes\commodore-64.json" />
+    <None Include="data\modes\falling-blocks.json" />
+    <None Include="data\modes\fire.json" />
+    <None Include="data\modes\game-boy.json" />
+    <None Include="data\modes\icq.json" />
+    <None Include="data\modes\invaders.json" />
+    <None Include="data\modes\lava-lamp.json" />
+    <None Include="data\modes\matrix.json" />
+    <None Include="data\modes\ms-dos.json" />
+    <None Include="data\modes\plain.json" />
+    <None Include="data\modes\plasma.json" />
+    <None Include="data\modes\shadow-arena.json" />
+    <None Include="data\modes\snake-phone.json" />
+    <None Include="data\modes\spectrum.json" />
+    <None Include="data\modes\starfield.json" />
+    <None Include="data\modes\synthwave.json" />
+    <None Include="data\modes\teletext.json" />
+    <None Include="data\modes\winamp.json" />
+    <None Include="data\modes\windows-95.json" />
+    <None Include="data\modes\windows-messenger.json" />
+    <None Include="data\modes\windows-xp.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TouchBar\TouchBar.vcxproj">
+      <Project>{9C9A6A23-6F5C-5290-B901-1B766786AAE6}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\TouchBarSetup\TouchBarSetup.vcxproj">
+      <Project>{05680776-4AB8-5371-8D7C-67AF85DA51C6}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{CBDE2EB8-B4DA-57A4-BA9D-E32D4018A8B0}</ProjectGuid>
+    <RootNamespace>SETouchBar</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+    <WholeProgramOptimization Condition="'$(Configuration)'=='Release'">true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="..\SETouchBar.props" />
+  </ImportGroup>
+  <PropertyGroup>
+    <TargetName>SETouchBar</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>header;..\TouchBar\header;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>winusb.lib;setupapi.lib;hid.lib;comctl32.lib;comdlg32.lib;taskschd.lib;wtsapi32.lib;powrprof.lib;dxva2.lib;windowscodecs.lib;windowsapp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>data;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <PostBuildEvent>
+      <Command>if not exist "$(OutDir)apps.ini" copy "$(ProjectDir)data\apps.ini" "$(OutDir)apps.ini"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

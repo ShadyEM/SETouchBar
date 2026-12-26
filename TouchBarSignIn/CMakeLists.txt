@@ -1,0 +1,6 @@
+file(GLOB_RECURSE SIGN_IN_FILES CONFIGURE_DEPENDS header/*.h source/*.cpp)
+add_executable(touchbar-signin WIN32 ${SIGN_IN_FILES})
+target_include_directories(touchbar-signin PRIVATE header ../TouchBarExamples/header)
+target_compile_definitions(touchbar-signin PRIVATE ${SETOUCHBAR_DEFINITIONS})
+target_compile_options(touchbar-signin PRIVATE ${SETOUCHBAR_WARNINGS})
+target_link_libraries(touchbar-signin PRIVATE touchbar setupapi wtsapi32 user32 gdi32 shell32 advapi32)

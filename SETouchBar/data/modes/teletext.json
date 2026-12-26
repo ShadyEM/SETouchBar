@@ -1,0 +1,43 @@
+{
+  "name": "Teletext",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#000000", "a": "#ff0000", "b": "#ffff00", "c": "#00ff00", "d": "#ffffff", "e": "#0000ff", "f": "#ff00ff" },
+    "pixels": [
+      "kkkkkkkkkkkkkkkk",
+      "kaaaakbbbbkcccck",
+      "kaaaakbbbbkcccck",
+      "kaaaakbbbbkcccck",
+      "kaaaakbbbbkcccck",
+      "kkkkkkkkkkkkkkkk",
+      "kcccckddddkeeeek",
+      "kcccckddddkeeeek",
+      "kcccckddddkeeeek",
+      "kcccckddddkeeeek",
+      "kkkkkkkkkkkkkkkk",
+      "keeeekffffkaaaak",
+      "keeeekffffkaaaak",
+      "keeeekffffkaaaak",
+      "keeeekffffkaaaak",
+      "kkkkkkkkkkkkkkkk"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" },
+    { "type": "mosaic", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "key", "left": 4, "right": 4, "top": 8, "bottom": 8 },
+    { "type": "box", "when": "held", "color": "#ffffff", "left": 4, "right": 4, "top": 8, "bottom": 8 },
+    { "type": "label", "when": "idle", "color": "contrast", "music": 100 },
+    { "type": "label", "when": "held", "color": "#0000ff", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#0000d8", "taskbar": "#000000", "dark": true, "pointer": "#ffff00", "pitch": 110, "rows": 240, "emblem": 40,
+    "wallpaper": [
+      { "type": "box", "color": "#000000" },
+      { "type": "mosaic", "music": 100 }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+file(GLOB_RECURSE SETUP_FILES CONFIGURE_DEPENDS header/*.h source/*.cpp)
+add_executable(touchbar-setup ${SETUP_FILES})
+target_include_directories(touchbar-setup PRIVATE header ../TouchBar/header)
+target_compile_definitions(touchbar-setup PRIVATE ${SETOUCHBAR_DEFINITIONS})
+target_compile_options(touchbar-setup PRIVATE ${SETOUCHBAR_WARNINGS})
+target_link_libraries(touchbar-setup PRIVATE setupapi newdev cfgmgr32 user32 advapi32)

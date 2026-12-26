@@ -1,0 +1,54 @@
+{
+  "name": "ICQ",
+  "font": { "face": "Arial", "height": 30, "bold": true },
+  "titleCase": true,
+  "margin": 64,
+  "icon": {
+    "colors": { "k": "#00c828", "a": "#ff281e", "b": "#ffe100" },
+    "pixels": [
+      "................",
+      "......kkkk......",
+      "...kkkkkkkaaa...",
+      "..kkkkkkkkaaaa..",
+      "..kkkkkkkaaaaa..",
+      "..kkkk.bb.aaaa..",
+      ".kkkk.bbbb.akkk.",
+      ".kkkkbbbbbbkkkk.",
+      ".kkkkbbbbbbkkkk.",
+      ".kkkk.bbbb.kkkk.",
+      "..kkkk.bb.kkkk..",
+      "..kkkkkkkkkkkk..",
+      "..kkkkkkkkkkkk..",
+      "...kkkkkkkkkk...",
+      "......kkkk......",
+      "................"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#969696" },
+    { "type": "equalizer", "color": "#a0c8a0", "to": "#ffe100", "width": 10, "step": 4, "opacity": 50 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#cccccc", "left": 2, "right": 2, "top": 2, "bottom": 2 },
+    { "type": "box", "when": "held", "color": "#fffaaa", "left": 2, "right": 2, "top": 2, "bottom": 2 },
+    { "type": "bevel", "when": "idle", "light": "#ffffff", "dark": "#5a5a5a", "thickness": 3, "left": 2, "right": 2, "top": 2, "bottom": 2 },
+    { "type": "bevel", "when": "held", "light": "#5a5a5a", "dark": "#ffffff", "thickness": 3, "left": 2, "right": 2, "top": 2, "bottom": 2 },
+    { "type": "flower", "when": "idle", "petals": "#00c828", "music": 100 },
+    { "type": "flower", "when": "held", "petals": "#96ff3c", "music": 100 },
+    { "type": "label", "when": "idle", "color": "#000078", "left": 44, "right": 8, "music": 100 },
+    { "type": "label", "when": "held", "color": "#c80000", "left": 44, "right": 8, "music": 100 }
+  ],
+  "border": [
+    { "type": "box", "color": "#b4dcb4", "to": "#5aa05a" },
+    { "type": "drift", "opacity": 45, "music": 100 },
+    { "type": "equalizer", "color": "#00a028", "to": "#ffe100", "width": 10, "step": 4, "opacity": 70 },
+    { "type": "bevel", "light": "#ffffff", "dark": "#5a5a5a", "left": 0, "right": 0, "top": 0, "bottom": 0 }
+  ],
+  "windows": {
+    "accent": "#00a028", "taskbar": "#c0c0c0", "pitch": 130, "rows": 240, "emblem": 40,
+    "wallpaper": [
+      { "type": "box", "color": "#b4dcb4", "to": "#5aa05a" },
+      { "type": "drift", "opacity": 30 }
+    ]
+  }
+}

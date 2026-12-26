@@ -1,0 +1,57 @@
+{
+  "name": "Windows XP",
+  "font": { "face": "Franklin Gothic Medium", "height": 33, "bold": false },
+  "titleCase": true,
+  "margin": 48,
+  "icon": {
+    "colors": { "k": "#5aa0ff", "a": "#ffffff", "b": "#6ec864", "c": "#288228" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkaaakkkkkkkkk",
+      "kkkaaaaakkkaakkk",
+      "kkkaaaaakkaaaakk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkbbkkkkkkkkkkk",
+      "kbbbbbbbkkkkkkkk",
+      "bbbccbbbbkkkkkkk",
+      "bcccccccbbkkkkkk",
+      "cccccccccbbbkkkk",
+      "ccccccccccbbbbkk",
+      "ccccccccccccbbbb",
+      "ccccccccccccccbb",
+      ".cccccccccccccc."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#3c8cfa", "to": "#245edc", "bottom": 50 },
+    { "type": "box", "color": "#245edc", "to": "#1842aa", "top": 10 },
+    { "type": "equalizer", "color": "#3ca03c", "to": "#8cdc50", "width": 12, "step": 4, "opacity": 60 }
+  ],
+  "keys": [
+    { "type": "box", "when": "first idle", "color": "#1a5419", "radius": 16, "left": 3, "right": 3, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "first held", "color": "#477c40", "radius": 16, "left": 3, "right": 3, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "rest idle", "color": "#1a4191", "radius": 7, "left": 3, "right": 3, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "rest held", "color": "#3a68a5", "radius": 7, "left": 3, "right": 3, "top": 4, "bottom": 4 },
+    { "type": "box", "when": "first idle", "color": "#6ec864", "to": "#288228", "radius": 14, "left": 5, "right": 5, "top": 6, "bottom": 6 },
+    { "type": "box", "when": "first held", "color": "#288228", "to": "#6ec864", "radius": 14, "left": 5, "right": 5, "top": 6, "bottom": 6 },
+    { "type": "box", "when": "rest idle", "color": "#5aa0ff", "to": "#2864e1", "radius": 5, "left": 5, "right": 5, "top": 6, "bottom": 6 },
+    { "type": "box", "when": "rest held", "color": "#2864e1", "to": "#5aa0ff", "radius": 5, "left": 5, "right": 5, "top": 6, "bottom": 6 },
+    { "type": "shine", "color": "#ffffff", "music": 100 },
+    { "type": "label", "color": "#0a1e50", "down": 2 },
+    { "type": "label", "color": "#ffffff" }
+  ],
+  "border": [
+    { "type": "box", "color": "#3c8cfa", "to": "#245edc", "bottom": 50 },
+    { "type": "box", "color": "#245edc", "to": "#1842aa", "top": 10 },
+    { "type": "drift", "opacity": 30, "music": 100 },
+    { "type": "equalizer", "color": "#3ca03c", "to": "#8cdc50", "width": 12, "step": 4, "opacity": 60 }
+  ],
+  "windows": {
+    "accent": "#0054e3", "taskbar": "#245edc", "rows": 4320,
+    "wallpaper": [
+      { "type": "meadow" }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Arcade Maze",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#28dcc8", "a": "#000000", "w": "#ffffff", "d": "#14786e", "g": "#ffe678" },
+    "pixels": [
+      "................",
+      "...w............",
+      "...d............",
+      "...d............",
+      "..kkkkkkkkk.....",
+      ".kkkkkkkkkkk....",
+      ".kkkaaaaaaak....",
+      ".kkkaawwaaak..g.",
+      ".kkkaawwaaak.ggg",
+      ".kkkaaaaaaak..g.",
+      ".kkkkkkkkkkk....",
+      "..kkkkkkkkk.....",
+      "....ddddd.......",
+      "....dwddd.......",
+      "....ddddd.......",
+      ".....ddd........"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" },
+    { "type": "chase", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#283cff", "radius": 10, "left": 3, "right": 3, "bottom": 22 },
+    { "type": "box", "when": "held", "color": "#ffffff", "radius": 10, "left": 3, "right": 3, "bottom": 22 },
+    { "type": "box", "color": "#000000", "radius": 8, "left": 5, "right": 5, "top": 2, "bottom": 24 },
+    { "type": "box", "when": "held", "color": "key", "radius": 7, "left": 7, "right": 7, "top": 4, "bottom": 26 },
+    { "type": "label", "when": "idle", "color": "key", "down": -11, "music": 100 },
+    { "type": "label", "when": "held", "color": "#000000", "down": -11, "music": 100 }
+  ],
+  "windows": {
+    "accent": "#283cff", "taskbar": "#00003c", "dark": true, "pointer": "#ffe678", "pitch": 140, "rows": 240,
+    "wallpaper": [
+      { "type": "box", "color": "#000000" },
+      { "type": "maze" }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+file(GLOB_RECURSE TOUCHBAR_FILES CONFIGURE_DEPENDS header/*.h source/*.h source/*.cpp)
+add_library(touchbar STATIC ${TOUCHBAR_FILES})
+target_include_directories(touchbar PUBLIC header PRIVATE source)
+target_compile_features(touchbar PUBLIC cxx_std_17)
+target_compile_definitions(touchbar PRIVATE ${SETOUCHBAR_DEFINITIONS})
+target_compile_options(touchbar PRIVATE ${SETOUCHBAR_WARNINGS})
+target_link_libraries(touchbar PRIVATE winusb setupapi hid)

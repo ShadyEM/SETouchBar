@@ -1,0 +1,44 @@
+{
+  "name": "Snake Phone",
+  "font": { "face": "pixel" },
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#aac86e", "a": "#223014" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkaaaaaaaakkkkk",
+      "kkkaaaaaaaakkkkk",
+      "kkkkkkkkkaakkkkk",
+      "kkkkkkkkkaakkkkk",
+      "kkkaaaaaaaakkkkk",
+      "kkkaaaaaaaakkkkk",
+      "kkkaakkkkkkkkkkk",
+      "kkkaakkkkkkkkkkk",
+      "kkkaaaaaakkkaakk",
+      "kkkaaaaaakkkaakk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#aac86e" },
+    { "type": "snakes", "color": "#223014", "music": 100 },
+    { "type": "equalizer", "color": "#6e8c3c", "to": "#6e8c3c", "width": 9, "step": 6, "opacity": 45 }
+  ],
+  "keys": [
+    { "type": "box", "when": "held", "color": "#223014", "left": 8, "right": 8, "top": 9, "bottom": 9 },
+    { "type": "divider", "when": "not-last", "color": "#223014", "thickness": 3, "dotted": 1 },
+    { "type": "label", "when": "idle", "color": "#223014" },
+    { "type": "label", "when": "held", "color": "#aac86e" }
+  ],
+  "windows": {
+    "accent": "#4a6428", "taskbar": "#223014", "pointer": "#223014", "pointerLine": "#aac86e", "pitch": 170, "rows": 150, "moment": 500, "emblem": 36,
+    "wallpaper": [
+      { "type": "box", "color": "#aac86e" },
+      { "type": "snakes", "count": 4, "length": 60 }
+    ]
+  }
+}

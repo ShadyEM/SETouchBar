@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="header">
+      <UniqueIdentifier>{b055dd35-1b96-50d6-8673-7177dc2b094a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="header\TouchBar">
+      <UniqueIdentifier>{4a9c0fa7-1c5f-55eb-bee8-30fbf02ab213}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{4f11cb5f-bd47-5552-a77c-50dd699940b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\TouchBar">
+      <UniqueIdentifier>{f8255a6a-bc05-5259-9973-ebfbca0f0625}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="header\TouchBar\SEColor.h">
+      <Filter>header\TouchBar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TouchBar\SETouchBar.h">
+      <Filter>header\TouchBar</Filter>
+    </ClInclude>
+    <ClInclude Include="header\TouchBar\SETouchBarInterface.h">
+      <Filter>header\TouchBar</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TouchBar\SETouchBarProtocol.h">
+      <Filter>source\TouchBar</Filter>
+    </ClInclude>
+    <ClInclude Include="source\TouchBar\SETouchInput.h">
+      <Filter>source\TouchBar</Filter>
+    </ClInclude>
+    <ClCompile Include="source\TouchBar\SETouchBar.cpp">
+      <Filter>source\TouchBar</Filter>
+    </ClCompile>
+    <ClCompile Include="source\TouchBar\SETouchInput.cpp">
+      <Filter>source\TouchBar</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

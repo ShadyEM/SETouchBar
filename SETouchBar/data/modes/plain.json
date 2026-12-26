@@ -1,0 +1,35 @@
+{
+  "name": "Plain",
+  "font": { "face": "Segoe UI", "height": 32, "bold": false },
+  "titleCase": true,
+  "margin": 44,
+  "icon": {
+    "colors": { "k": "#303030", "a": "#ffffff" },
+    "pixels": [
+      "................",
+      "................",
+      "................",
+      "..kkkkkkkkkkkk..",
+      ".kkkkkkkkkkkkkk.",
+      ".kkkkaaaaakkkkk.",
+      ".kkkkakkkkkkkkk.",
+      ".kkkkakkkkkkkkk.",
+      ".kkkkaaaakkkkkk.",
+      ".kkkkakkkkkkkkk.",
+      ".kkkkakkkkkkkkk.",
+      ".kkkkkkkkkkkkkk.",
+      "..kkkkkkkkkkkk..",
+      "................",
+      "................",
+      "................"
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#303030", "radius": 9, "left": 5, "right": 5 },
+    { "type": "box", "when": "held", "color": "#6e6e6e", "radius": 9, "left": 5, "right": 5 },
+    { "type": "label", "color": "#ffffff" }
+  ]
+}

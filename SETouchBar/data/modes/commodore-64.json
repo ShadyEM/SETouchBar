@@ -1,0 +1,46 @@
+{
+  "name": "Commodore 64",
+  "font": { "face": "pixel" },
+  "margin": 52,
+  "icon": {
+    "colors": { "k": "#7869c4", "a": "#40318d", "b": "#c4bcfa" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkk",
+      "kkaaaaaaaaaaaakk",
+      "kkabbbbbbbaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkabbbbaaaaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkabbaaaaaaaaakk",
+      "kkabbaaaaaaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkaaaaaaaaaaaakk",
+      "kkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#7869c4" },
+    { "type": "raster-bars", "music": 100 }
+  ],
+  "keys": [
+    { "type": "box", "when": "idle", "color": "#40318d", "left": 6, "right": 6, "top": 8, "bottom": 8 },
+    { "type": "box", "when": "held", "color": "#c4bcfa", "left": 6, "right": 6, "top": 8, "bottom": 8 },
+    { "type": "label", "when": "idle", "color": "#c4bcfa", "left": 16, "right": 16, "music": 100 },
+    { "type": "label", "when": "held", "color": "#40318d", "left": 16, "right": 16, "music": 100 },
+    { "type": "cursor", "when": "idle", "color": "#c4bcfa", "music": 100 },
+    { "type": "cursor", "when": "held", "color": "#40318d", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#7869c4", "taskbar": "#40318d", "dark": true, "pointer": "#c4bcfa", "pointerLine": "#40318d", "pitch": 75, "rows": 200,
+    "wallpaper": [
+      { "type": "box", "color": "#7869c4" },
+      { "type": "raster-bars" },
+      { "type": "box", "color": "#40318d", "left": 60, "right": 60, "top": 26, "bottom": 26 }
+    ]
+  }
+}

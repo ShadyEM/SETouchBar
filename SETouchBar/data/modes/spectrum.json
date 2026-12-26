@@ -1,0 +1,48 @@
+{
+  "name": "Spectrum",
+  "font": { "face": "pixel" },
+  "margin": 80,
+  "tightMargin": 48,
+  "icon": {
+    "colors": { "k": "#000000", "a": "#ff0000", "b": "#ffff00", "c": "#00ff00", "d": "#00ffff" },
+    "pixels": [
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkaabbccddkkk",
+      "kkkkkaabbccddkkk",
+      "kkkkaabbccddkkkk",
+      "kkkkaabbccddkkkk",
+      "kkkaabbccddkkkkk",
+      "kkkaabbccddkkkkk",
+      "kkaabbccddkkkkkk",
+      "kkaabbccddkkkkkk",
+      "kaabbccddkkkkkkk",
+      "kaabbccddkkkkkkk",
+      "kabbccddkkkkkkkk",
+      "kabbccddkkkkkkkk",
+      "kbbccddkkkkkkkkk",
+      "kbbccddkkkkkkkkk",
+      ".kkkkkkkkkkkkkk."
+    ]
+  },
+  "background": [
+    { "type": "box", "color": "#000000" }
+  ],
+  "keys": [
+    { "type": "tape-border", "colors": ["#ff0000", "#ffff00", "#00ff00", "#00ffff"], "loading": ["#ffff00", "#0000ff"], "music": 100 },
+    { "type": "slashes", "when": "idle", "colors": ["#ff0000", "#ffff00", "#00ff00", "#00ffff"], "paper": "#000000", "music": 100 },
+    { "type": "slashes", "when": "held", "colors": ["#ff0000", "#ffff00", "#00ff00", "#00ffff"], "paper": "key", "music": 100 },
+    { "type": "label", "when": "idle", "color": "key", "glint": "#ffffff", "left": 0, "right": 0, "music": 100 },
+    { "type": "label", "when": "held", "color": "#000000", "left": 0, "right": 0, "music": 100 }
+  ],
+  "border": [
+    { "type": "loading", "music": 100 }
+  ],
+  "windows": {
+    "accent": "#d80000", "taskbar": "#141414", "dark": true, "pitch": 120, "rows": 240, "emblem": 45,
+    "wallpaper": [
+      { "type": "box", "color": "#0000d8" },
+      { "type": "raster-bars", "colors": ["#d8d800", "#d8d800", "#d8d800", "#0000d8", "#0000d8", "#0000d8", "#0000d8", "#0000d8", "#d8d800", "#d8d800", "#d8d800", "#d8d800", "#d8d800", "#0000d8", "#0000d8", "#0000d8"] },
+      { "type": "box", "color": "#000000", "left": 70, "right": 70, "top": 34, "bottom": 34 }
+    ]
+  }
+}
