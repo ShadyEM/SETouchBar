@@ -1,19 +1,40 @@
 # SE TouchBar
 
-Colorful, animated, music-reactive keys:
+Themes for Windows and Linux that move to your music. Pick one of 26 looks, from Windows XP
+and Commodore 64 to Matrix and Synthwave, and it goes on:
 
-- **On the Touch Bar** of Intel MacBook Pros running Windows (Boot Camp), using only
-  drivers built into Windows.
-- **On the screen of any Windows or Linux computer,** as a strip along the bottom for
-  touch or mouse.
+- **A strip of animated keys** along the bottom of the screen, for mouse or touch: media keys,
+  F1-F12, letters, and controls for the app you are using.
+- **A border around the whole screen,** if you want one.
+- **Windows itself:** colors, taskbar, wallpaper, pointer and sounds. One click undoes it.
+- **The Touch Bar** of Intel MacBook Pros running Windows (Boot Camp). This is where the
+  project started, and it uses only drivers built into Windows.
 
-The small C++17 library that draws on the Touch Bar can also be used by itself.
+Every look can be changed, and you can make your own. It is free and open source.
+
+## Download
+
+Everything is on the [latest release](https://github.com/ShadyEM/SETouchBar/releases/latest) page.
+
+**Windows 10 and 11 (64-bit):** download `SETouchBarInstaller.exe` and open it. The installer
+is not signed, so Windows may show "Windows protected your PC". Press **More info**, then
+**Run anyway**.
+
+**Ubuntu, Debian and relatives (64-bit PC):** download `setouchbar_amd64.deb` and open it with
+your software installer, or run this in the folder you saved it to:
+
+```
+sudo apt install ./setouchbar_amd64.deb
+```
+
+Then open **SE TouchBar** from your programs. It needs an X11 session, see
+[The app on Linux](#the-app-on-linux).
 
 ## The app on Windows
 
-Run `SETouchBarInstaller`, which adds the app to the Start menu and opens it. Then press
-**Start**. The keys show on the Touch Bar if there is one. On any other computer they show
-on a strip above the taskbar. A Mac can have both: tick **Show the keys on the screen too**.
+The installer adds the app to the Start menu and opens it. Then press **Start**. The keys show
+on the Touch Bar if there is one. On any other computer they show on a strip above the
+taskbar. A Mac can have both: tick **Show the keys on the screen too**.
 
 On a wide screen the keys stay together in the middle, so the mouse has less far to go. The
 key under the mouse lights up, and turning the wheel over the strip changes the volume.
@@ -105,8 +126,6 @@ down or sends what you type. Unticking the box removes the service.
 Your settings, looks and `apps.ini` are in `%APPDATA%\SETouchBar` and
 `HKEY_CURRENT_USER\Software\SETouchBar`. Removing the app keeps them unless you tick the box.
 
-The installer is not signed, so Windows may say that it does not know the publisher.
-
 You can also run `SETouchBar` from the folder where you built it, without installing. Then
 Windows asks for permission each time the Touch Bar is turned on.
 
@@ -117,7 +136,8 @@ Its icon in the top bar has the looks, the demo, the settings, Start, Stop and Q
 look to start with it: `setouchbar fire`. **Border around the screen** in that menu carries the
 look on up both sides and along the top, inside GNOME's top bar and the dock.
 
-It needs an X11 session; on Ubuntu, choose "Ubuntu on Xorg" when signing in. Brightness keys
+It needs an X11 session; on Ubuntu, choose "Ubuntu on Xorg" when signing in. Ubuntu 25.10 and
+newer no longer offer that with GNOME. Brightness keys
 need GNOME, and the icon needs its AppIndicator extension, which Ubuntu has. There is no
 editor for the looks yet: `~/.config/setouchbar` has `apps.ini` for the app controls and
 `modes` for your own looks.
@@ -126,6 +146,8 @@ While music plays, GNOME shows its microphone sign, as it does for every program
 listens to sound. The app only listens to what the computer plays, never the microphone.
 
 ## The library
+
+The small C++17 library that draws on the Touch Bar can also be used by itself.
 
 ```cpp
 #include <TouchBar/SETouchBar.h>
@@ -190,7 +212,13 @@ cmake --build build
 build/setouchbar
 ```
 
-This builds the app only; the library is for the Touch Bar under Windows.
+This builds the app only; the library is for the Touch Bar under Windows. To make the
+package, run `cpack` in the `build` folder.
+
+## Making a release
+
+Change the version in `SETouchBar/data/SEVersion.h`, then push a tag such as `v1.2.1`. GitHub
+builds the installer and the package and puts them in a draft release, for you to publish.
 
 ## Finding your way in the code
 

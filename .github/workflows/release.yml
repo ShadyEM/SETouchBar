@@ -1,0 +1,63 @@
+# Builds the Windows installer and the Linux package. A pushed tag such as v1.2.1 also
+# puts them in a draft release, which a person then checks and publishes.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v7
+      - run: cmake -B build -A x64
+      - run: cmake --build build --config Release --parallel
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows
+          path: build/Release/SETouchBarInstaller.exe
+          if-no-files-found: error
+  linux:
+    runs-on: ubuntu-22.04 # the oldest one, so that the package also installs on newer systems
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ cmake pkg-config libx11-dev libxext-dev libxi-dev libxtst-dev \
+            libxrandr-dev libxss-dev libfreetype-dev libfontconfig-dev libpulse-dev libdbus-1-dev \
+            xvfb desktop-file-utils
+      - run: cmake -B build && cmake --build build --parallel && cd build && cpack
+      - name: Install the package and start the app
+        run: |
+          dpkg-deb --info build/setouchbar_amd64.deb
+          dpkg-deb --contents build/setouchbar_amd64.deb
+          desktop-file-validate SETouchBar/data/linux/setouchbar.desktop
+          sudo apt-get install -y ./build/setouchbar_amd64.deb
+          code=0; xvfb-run -a timeout 10 setouchbar matrix || code=$?
+          test $code -eq 124 || test $code -eq 0
+          test -f ~/.config/setouchbar/apps.ini
+          grep -q ModeId=matrix ~/.config/setouchbar/settings.ini
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux
+          path: build/setouchbar_amd64.deb
+          if-no-files-found: error
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [windows, linux]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: files
+          merge-multiple: true
+      - run: |
+          grep -q "\"${GITHUB_REF_NAME#v}\"" SETouchBar/data/SEVersion.h
+          gh release create "$GITHUB_REF_NAME" --draft --title "SE TouchBar ${GITHUB_REF_NAME#v}" --notes-file .github/release-notes.md files/*
+        env:
+          GH_TOKEN: ${{ github.token }}

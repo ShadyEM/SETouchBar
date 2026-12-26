@@ -73,19 +73,22 @@ private:
 	std::chrono::steady_clock::time_point m_NextDemoStep;
 };
 
-// Opens a file or folder in the program the desktop uses for it.
-void OpenWithDesktop( const std::filesystem::path& _Path )
+// Runs a program of the desktop, without waiting for it.
+void RunProgram( const std::vector<std::string>& _Arguments )
 {
-	const std::string path = _Path.string();
-	char program[] = "xdg-open";
-	char* arguments[] = { program, const_cast<char*>( path.c_str() ), nullptr };
+	std::vector<char*> arguments;
+	for ( const std::string& argument : _Arguments )
+	{
+		arguments.push_back( const_cast<char*>( argument.c_str() ) );
+	}
+	arguments.push_back( nullptr );
 	const pid_t child = fork();
 	if ( child == 0 )
 	{
 		// A grandchild, so that nobody has to wait for it.
 		if ( fork() == 0 )
 		{
-			execvp( program, arguments );
+			execvp( arguments[0], arguments.data() );
 		}
 		_exit( 0 );
 	}
@@ -93,6 +96,19 @@ void OpenWithDesktop( const std::filesystem::path& _Path )
 	{
 		waitpid( child, nullptr, 0 );
 	}
+}
+
+// Opens a file or folder in the program the desktop uses for it.
+void OpenWithDesktop( const std::filesystem::path& _Path )
+{
+	RunProgram( { "xdg-open", _Path.string() } );
+}
+
+// Says it in the terminal and, for people who started the app from its icon, on the desktop.
+void Tell( const std::string& _Text )
+{
+	std::fprintf( stderr, "setouchbar: %s\n", _Text.c_str() );
+	RunProgram( { "notify-send", "-i", "setouchbar", "SE TouchBar", _Text } );
 }
 
 std::filesystem::path ConfigFolder()
@@ -405,8 +421,13 @@ int main( int _iCount, char** _pArguments )
 	const int lock = open( ( folder / SETOUCHBAR_LOCK_FILE ).c_str(), O_RDWR | O_CREAT | O_CLOEXEC, 0600 );
 	if ( lock < 0 || flock( lock, LOCK_EX | LOCK_NB ) != 0 )
 	{
-		std::fprintf( stderr, "setouchbar: %s\n", lock < 0 ? std::strerror( errno ) : "it is already running" );
+		Tell( lock < 0 ? std::strerror( errno ) : "It is already running. Look for its icon in the top bar." );
 		return 1;
+	}
+	const char* session = std::getenv( "XDG_SESSION_TYPE" );
+	if ( session && std::strcmp( session, "wayland" ) == 0 )
+	{
+		Tell( "This is a Wayland session, where the keys may not work. Sign out and choose an X11 (Xorg) session." );
 	}
 	SETouchBarApp app( folder );
 	return app.Run( mode );

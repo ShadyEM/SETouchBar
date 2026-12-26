@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SE TouchBar
+Comment=Animated themes that move to your music
+Exec=setouchbar
+Icon=setouchbar
+Terminal=false
+Categories=Utility;
+Keywords=theme;strip;border;keys;music;
