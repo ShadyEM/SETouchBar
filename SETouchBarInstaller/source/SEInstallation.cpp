@@ -150,7 +150,7 @@ HRESULT AddShortcut( const std::wstring& _Folder )
 	}
 	link->SetPath( ( _Folder + SETOUCHBAR_APP_FILE ).c_str() );
 	link->SetWorkingDirectory( _Folder.c_str() );
-	link->SetDescription( L"Colorful keys for the Touch Bar and the screen" );
+	link->SetDescription( L"Themes that move to your music" );
 	const IPersistFilePtr file = link;
 	return file ? file->Save( Shortcut().c_str(), TRUE ) : E_NOINTERFACE;
 }

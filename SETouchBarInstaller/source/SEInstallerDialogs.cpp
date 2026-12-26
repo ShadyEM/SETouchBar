@@ -130,7 +130,8 @@ int SEInstallerDialogs::Install()
 	const bool update = SEInstallation::IsInstalled();
 	SEQuestion question;
 	question.m_wszHeading = update ? L"Update SE TouchBar?" : L"Install SE TouchBar?";
-	question.m_wszText = L"Colorful, animated keys that move to your music, on the Touch Bar or along the bottom of the screen.\n\n"
+	question.m_wszText = L"Themes for Windows that move to your music: animated keys, a border around the screen, and Windows itself in 26 looks. On "
+	                     L"a MacBook, the Touch Bar too.\n\n"
 	                     L"Windows asks for permission once. After that, on a Mac with a Touch Bar, the app can turn the bar on without asking.";
 	question.m_wszButton = update ? L"Update" : L"Install";
 	question.m_wszCheck = L"Start when I sign in to Windows";
