@@ -8,6 +8,7 @@
 #include <shellapi.h>
 #include <wtsapi32.h>
 
+#include <SEVersion.h>
 #include <App/Windows/SEAppProcess.h>
 #include <App/Windows/SEMainWindow.h>
 #include <App/Windows/SEModeEditor.h>
@@ -25,6 +26,7 @@ namespace
 {
 
 const wchar_t SETOUCHBAR_TITLE[] = L"SE TouchBar";
+const wchar_t SETOUCHBAR_TITLE_AND_VERSION[] = L"SE TouchBar " SETOUCHBAR_VERSION_TEXT;
 const wchar_t SETOUCHBAR_SETTINGS_KEY[] = L"Software\\SETouchBar";
 const UINT SETOUCHBAR_STARTED = WM_APP + 1; // wParam: setup's exit code
 const UINT SETOUCHBAR_LOST = WM_APP + 2;
@@ -454,8 +456,16 @@ void SEMainWindow::PaintBanner()
 	HGDIOBJ oldFont = SelectObject( dc, title );
 	banner.left = Scaled( 20 );
 	DrawTextW( dc, SETOUCHBAR_TITLE, -1, &banner, DT_SINGLELINE | DT_VCENTER );
+	RECT version = banner;
+	DrawTextW( dc, SETOUCHBAR_TITLE, -1, &version, DT_SINGLELINE | DT_CALCRECT );
+	version = { version.right + Scaled( 10 ), banner.top + Scaled( 6 ), banner.right, banner.bottom }; // on the title's baseline
+	HFONT light = Font( 14, FW_NORMAL );
+	SelectObject( dc, light );
+	SetTextColor( dc, RGB( 170, 170, 170 ) );
+	DrawTextW( dc, SETOUCHBAR_VERSION_TEXT, -1, &version, DT_SINGLELINE | DT_VCENTER );
 	SelectObject( dc, oldFont );
 	DeleteObject( title );
+	DeleteObject( light );
 	PaintPreview( dc );
 	EndPaint( m_Window, &paint );
 }
@@ -927,7 +937,7 @@ NOTIFYICONDATAW SEMainWindow::TrayIcon() const
 	data.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP;
 	data.uCallbackMessage = SETOUCHBAR_TRAY;
 	data.hIcon = m_SmallIcon;
-	wcscpy_s( data.szTip, SETOUCHBAR_TITLE );
+	wcscpy_s( data.szTip, SETOUCHBAR_TITLE_AND_VERSION );
 	return data;
 }
 
@@ -941,6 +951,8 @@ void SEMainWindow::TrayMenu()
 {
 	HMENU menu = CreatePopupMenu();
 	const bool busy = m_State == eSEState::Starting;
+	AppendMenuW( menu, MF_STRING | MF_GRAYED, 0, SETOUCHBAR_TITLE_AND_VERSION );
+	AppendMenuW( menu, MF_SEPARATOR, 0, nullptr );
 	AppendMenuW( menu, MF_STRING, SETOUCHBAR_SHOW, L"Open" );
 	AppendMenuW( menu, MF_STRING | ( busy ? MF_GRAYED : 0 ), SETOUCHBAR_TOGGLE, m_State == eSEState::Running ? L"Stop" : L"Start" );
 	if ( m_bHasTouchBar )

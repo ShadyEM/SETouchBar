@@ -400,9 +400,14 @@ int SETouchBarApp::Run( const std::string& _ModeId )
 int main( int _iCount, char** _pArguments )
 {
 	const std::string mode = _iCount > 1 ? _pArguments[1] : "";
+	if ( _iCount == 2 && mode == "--version" )
+	{
+		std::puts( "SE TouchBar " SETOUCHBAR_VERSION );
+		return 0;
+	}
 	if ( _iCount > 2 || ( !mode.empty() && mode[0] == '-' ) )
 	{
-		std::fprintf( stderr, "Usage: %s [mode id]\nShows a strip of keys along the bottom of the screen.\n", _pArguments[0] );
+		std::fprintf( stderr, "Usage: %s [mode id | --version]\nShows a strip of keys along the bottom of the screen.\n", _pArguments[0] );
 		return 2;
 	}
 	SEScreenStrip::AllowThreads(); // the bar and the keys use X from their own threads

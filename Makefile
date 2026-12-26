@@ -86,6 +86,7 @@ LIBRARY_HEADERS = \
 	TouchBar\source\TouchBar\*.h
 
 APP_HEADERS = \
+	SETouchBar\data\SEVersion.h \
 	SETouchBar\header\App\Windows\*.h \
 	SETouchBar\header\Apps\*.h \
 	SETouchBar\header\Bar\*.h \
@@ -122,37 +123,37 @@ clean:
 	$(CXX) $(CXX_FLAGS) /ITouchBarExamples\header /ITouchBar\header /Fo$(OBJ)\examples\ $<
 
 {SETouchBar\source\App\Windows}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Apps}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Bar}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Bar\Windows}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Layers}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Modes}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Modes\Windows}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Music}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Music\Windows}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Text}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {SETouchBar\source\Text\Windows}.cpp{$(OBJ)\app}.obj::
-	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ITouchBar\header /Fo$(OBJ)\app\ $<
+	$(CXX) $(CXX_FLAGS) /ISETouchBar\header /ISETouchBar\data /ITouchBar\header /Fo$(OBJ)\app\ $<
 
 {TouchBarSignIn\source}.cpp{$(OBJ)\signin}.obj::
 	$(CXX) $(CXX_FLAGS) /ITouchBarSignIn\header /ITouchBar\header /ITouchBarExamples\header /Fo$(OBJ)\signin\ $<

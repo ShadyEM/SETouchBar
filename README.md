@@ -189,7 +189,6 @@ Needs Visual Studio with the C++ workload. Pick whichever way you like:
   ```
 
 Each of these also builds `SETouchBarInstaller.exe`, a single file to give to other people.
-The version number is in `SETouchBar/data/SEVersion.h`.
 
 When you add a source file, add it to the `.vcxproj` and the `Makefile`; CMake finds it by itself.
 
@@ -215,9 +214,15 @@ build/setouchbar
 This builds the app only; the library is for the Touch Bar under Windows. To make the
 package, run `cpack` in the `build` folder.
 
-## Making a release
+## Versions and releases
 
-Change the version in `SETouchBar/data/SEVersion.h`, then push a tag such as `v1.2.1`. GitHub
+The app shows its version beside its name and in the tray icon's menu; on Linux,
+`setouchbar --version` prints it too. In a version such as 1.3.0, the last number goes up for
+fixes, the middle one for new features, and the first one when your own looks or settings from
+before would no longer work.
+
+To make a release, change the version in `SETouchBar/data/SEVersion.h`, the only place it is
+written, and push a tag with the same number, such as `v1.3.0`. GitHub
 builds the installer and the package and puts them in a draft release, for you to publish.
 
 ## Finding your way in the code

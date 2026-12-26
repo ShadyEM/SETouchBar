@@ -270,6 +270,10 @@ void SETrayIcon::SEImpl::BuildMenu()
 	SEMenuItem separator;
 	separator.m_Kind = eSEMenuKind::Separator;
 
+	SEMenuItem version = item( "SE TouchBar " SETOUCHBAR_VERSION, eSETrayCommand::Toggle );
+	version.m_bEnabled = false; // only to read
+	add( 0, version );
+	add( 0, separator );
 	add( 0, item( state.m_bRunning ? "Stop" : "Start", eSETrayCommand::Toggle ) );
 	SEMenuItem looks = item( "Look", eSETrayCommand::ChooseMode );
 	looks.m_Kind = eSEMenuKind::Submenu;
@@ -481,7 +485,7 @@ void SETrayIcon::SEImpl::WriteItemProperty( SEWriter& _Writer, const char* _szNa
 		              {
 			              _Tip.String( "" );
 			              _Tip.Open( DBUS_TYPE_ARRAY, "(iiay)", []( SEWriter& ) {} );
-			              _Tip.String( "SE TouchBar" );
+			              _Tip.String( "SE TouchBar " SETOUCHBAR_VERSION );
 			              _Tip.String( m_ModeName.c_str() );
 		              } );
 	}

@@ -14,7 +14,7 @@ else()
     target_include_directories(SETouchBar PRIVATE ${PROJECT_SOURCE_DIR}/TouchBar/header)
     include(Linux.cmake)
 endif()
-target_include_directories(SETouchBar PRIVATE header)
+target_include_directories(SETouchBar PRIVATE header data)
 target_compile_definitions(SETouchBar PRIVATE ${SETOUCHBAR_DEFINITIONS})
 target_compile_options(SETouchBar PRIVATE ${SETOUCHBAR_WARNINGS})
 

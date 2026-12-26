@@ -2,5 +2,5 @@
 // The version of the app and its installer. Also read by the resource compiler.
 #pragma once
 
-#define SETOUCHBAR_VERSION_NUMBERS 1, 2, 1, 0
-#define SETOUCHBAR_VERSION_TEXT L"1.2.1"
+#define SETOUCHBAR_VERSION_NUMBERS 1, 3, 0, 0
+#define SETOUCHBAR_VERSION_TEXT L"1.3.0"

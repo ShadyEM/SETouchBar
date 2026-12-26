@@ -1,4 +1,4 @@
-# Builds the Windows installer and the Linux package. A pushed tag such as v1.2.1 also
+# Builds the Windows installer and the Linux package. A pushed tag such as v1.3.0 also
 # puts them in a draft release, which a person then checks and publishes.
 name: Release
 on:
@@ -35,6 +35,7 @@ jobs:
           dpkg-deb --contents build/setouchbar_amd64.deb
           desktop-file-validate SETouchBar/data/linux/setouchbar.desktop
           sudo apt-get install -y ./build/setouchbar_amd64.deb
+          setouchbar --version | grep -F "$(dpkg-deb -f build/setouchbar_amd64.deb Version)"
           code=0; xvfb-run -a timeout 10 setouchbar matrix || code=$?
           test $code -eq 124 || test $code -eq 0
           test -f ~/.config/setouchbar/apps.ini
