@@ -1,5 +1,9 @@
 # SE TouchBar
 
+[![Watch the trailer: a MacBook with the Synthwave look on its screen and Touch Bar](https://img.youtube.com/vi/zOhcqccLS3c/maxresdefault.jpg)](https://youtu.be/zOhcqccLS3c)
+
+**[Watch the trailer](https://youtu.be/zOhcqccLS3c)** (82 seconds, with sound). The laptop in it is a 3D model; the looks are the app's own.
+
 Themes for Windows and Linux that move to your music. Pick one of 26 looks, from Windows XP
 and Commodore 64 to Matrix and Synthwave, and it goes on:
 
