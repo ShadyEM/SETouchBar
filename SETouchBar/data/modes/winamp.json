@@ -46,6 +46,7 @@
   ],
   "windows": {
     "accent": "#3c3c5a", "taskbar": "#23233a", "dark": true, "pointer": "#ceb260", "pitch": 80, "rows": 240,
+    "frame": { "corners": "square" },
     "wallpaper": [
       { "type": "box", "color": "#0a0a10", "to": "#1e1e2e" },
       { "type": "equalizer", "color": "#00c800", "to": "#f01e00", "width": 14, "step": 5, "opacity": 85 },

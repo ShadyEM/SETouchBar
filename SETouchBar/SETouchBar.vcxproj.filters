@@ -96,6 +96,9 @@
     <ClInclude Include="header\App\Windows\SEModeEditorTools.h">
       <Filter>header\App\Windows</Filter>
     </ClInclude>
+    <ClInclude Include="header\App\Windows\SEWindowFrames.h">
+      <Filter>header\App\Windows</Filter>
+    </ClInclude>
     <ClInclude Include="header\App\Windows\SEWindowsHelpers.h">
       <Filter>header\App\Windows</Filter>
     </ClInclude>
@@ -229,6 +232,9 @@
       <Filter>source\App\Windows</Filter>
     </ClCompile>
     <ClCompile Include="source\App\Windows\SETouchBarApp.cpp">
+      <Filter>source\App\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\App\Windows\SEWindowFrames.cpp">
       <Filter>source\App\Windows</Filter>
     </ClCompile>
     <ClCompile Include="source\App\Windows\SEWindowsHelpers.cpp">

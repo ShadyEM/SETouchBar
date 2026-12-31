@@ -271,6 +271,26 @@ SEColor AccentOf( const std::vector<std::uint32_t>& _Icon )
 		     static_cast<std::uint8_t>( most->first ) };
 }
 
+SEFrameStyle ReadFrame( const SEJson& _Json, const SEWindowsStyle& _Windows )
+{
+	const SEJson nothing = SEJson::MakeObject(), *found = _Json.Find( "frame" ), &json = found ? *found : nothing;
+	if ( json.m_Type != SEJson::Object )
+	{
+		throw SEJsonError( "\"frame\" should be settings in { }" );
+	}
+	SEFrameStyle frame;
+	const std::string corners = TextOf( json, "corners", _Windows.m_bBlocky ? "square" : "round" );
+	if ( corners != "square" && corners != "small" && corners != "round" )
+	{
+		throw SEJsonError( "\"corners\" should be \"square\", \"small\" or \"round\"" );
+	}
+	frame.m_Corners = corners == "square" ? SEFrameStyle::Square : corners == "small" ? SEFrameStyle::Small : SEFrameStyle::Round;
+	frame.m_Border = PlainColorOf( json, "border", _Windows.m_Accent );
+	frame.m_Title = PlainColorOf( json, "title", _Windows.m_Accent );
+	frame.m_TitleText = PlainColorOf( json, "titleText", LightOf( frame.m_Title ) > 110 ? SEInk::Black : SEInk::White );
+	return frame;
+}
+
 SEWindowsStyle ReadWindows( const SEJson& _Json, const SEModeStyle& _Style )
 {
 	const SEJson nothing = SEJson::MakeObject(), *found = _Json.Find( "windows" ), &json = found ? *found : nothing;
@@ -296,6 +316,7 @@ SEWindowsStyle ReadWindows( const SEJson& _Json, const SEModeStyle& _Style )
 	}
 	windows.m_Sound = sound == "beep" ? SEWindowsStyle::Beep : sound == "soft" ? SEWindowsStyle::Soft : SEWindowsStyle::Bell;
 	windows.m_iPitch = NumberOf( json, "pitch", 100, 25, 400 );
+	windows.m_Frame = ReadFrame( json, windows );
 	return windows;
 }
 

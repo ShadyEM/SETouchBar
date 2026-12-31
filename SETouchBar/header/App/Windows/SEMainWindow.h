@@ -8,6 +8,7 @@
 #include <windows.h>
 #include <shellapi.h>
 
+#include <App/Windows/SEWindowFrames.h>
 #include <Bar/SEBarController.h>
 #include <Bar/SEBarScreen.h>
 #include <Modes/SEModeLibrary.h>
@@ -102,6 +103,9 @@ private:
 
 	void ShowWindowsLook();
 
+	/// Puts the chosen look on the frames of all windows, or takes it off.
+	void ShowFrames();
+
 	void ShowStrip( bool _bShow );
 
 	void StopStrip();
@@ -138,7 +142,9 @@ private:
 	HFONT m_Normal = nullptr, m_Large = nullptr;
 	HWND m_Window = nullptr, m_Status = nullptr, m_Toggle = nullptr, m_FunctionKeys = nullptr, m_AppControls = nullptr, m_EditApps = nullptr,
 	     m_ModeLabel = nullptr, m_Mode = nullptr, m_Customize = nullptr, m_Demo = nullptr, m_ShowStrip = nullptr, m_SignIn = nullptr,
-	     m_SignInKeys = nullptr, m_WindowsLook = nullptr, m_Border = nullptr;
+	     m_SignInKeys = nullptr, m_WindowsLook = nullptr, m_Border = nullptr, m_FramesBox = nullptr;
+	SEWindowFrames m_Frames;
+	bool m_bFrames = false;   // whether the user wants them
 	bool m_bDressing = false; // Windows, on another thread
 	int m_iDemoStep = -1;     // -1: not playing
 	std::string m_BeforeDemo;

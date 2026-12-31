@@ -35,6 +35,7 @@
   ],
   "windows": {
     "accent": "#007a20", "taskbar": "#001e08", "dark": true, "pointer": "#00e63c", "sound": "soft", "pitch": 60, "rows": 360, "moment": 300,
+    "frame": { "corners": "square" },
     "wallpaper": [
       { "type": "box", "color": "#000000" },
       { "type": "code-rain" }

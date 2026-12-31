@@ -12,6 +12,20 @@
 
 constexpr int SETOUCHBAR_ICON_SIZE = 16;
 
+/// The windows of all programs: "frame" in "windows".
+struct SEFrameStyle
+{
+	enum eSECorners
+	{
+		Square,
+		Small, // slightly round
+		Round
+	};
+
+	eSECorners m_Corners = Round;
+	SEColor m_Border, m_Title, m_TitleText; // the title's are for the active window
+};
+
 /// How a look dresses Windows itself: "windows" in its file. What is left out
 /// there is worked out from the rest of the look.
 struct SEWindowsStyle
@@ -33,6 +47,7 @@ struct SEWindowsStyle
 	bool m_bBlocky = false; // the pointer
 	eSESound m_Sound = Bell;
 	int m_iPitch = 100;
+	SEFrameStyle m_Frame;
 };
 
 struct SEModeStyle

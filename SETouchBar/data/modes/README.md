@@ -65,6 +65,20 @@ without it gets a version worked out from its icon, background and font.
 | `pointer`, `pointerLine` | The mouse pointer and its edge. It is blocky if the font is |
 | `sound` | `"bell"`, `"beep"` or `"soft"` |
 | `pitch` | Of the sounds, 25 to 400. 100 is normal |
+| `frame` | The windows of all programs, see below |
+
+`frame` needs Windows 11 and is used when the app is set to give all windows the look's frame:
+
+```json
+"frame": { "corners": "square", "border": "#c0c0c0", "title": "#000080", "titleText": "#ffffff" }
+```
+
+| | |
+|---|---|
+| `corners` | `"square"`, `"small"` or `"round"`. Without it they are square if the font is `"pixel"`, and round if not |
+| `border` | The thin line around each window. Default `accent` |
+| `title` | The title bar of the active window. Default `accent` |
+| `titleText` | Its text. Default black or white, whichever is readable |
 
 Layers are drawn in order, so later ones cover earlier ones. The bar is 60 pixels high and
 2170 wide, and `left`, `right`, `top` and `bottom` are gaps in those pixels. Anything you

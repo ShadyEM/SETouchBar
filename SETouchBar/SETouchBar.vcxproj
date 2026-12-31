@@ -23,6 +23,7 @@
     <ClInclude Include="header\App\Windows\SEMainWindow.h" />
     <ClInclude Include="header\App\Windows\SEModeEditor.h" />
     <ClInclude Include="header\App\Windows\SEModeEditorTools.h" />
+    <ClInclude Include="header\App\Windows\SEWindowFrames.h" />
     <ClInclude Include="header\App\Windows\SEWindowsHelpers.h" />
     <ClInclude Include="header\App\Windows\SEWindowsLook.h" />
     <ClInclude Include="header\App\Windows\SEWindowsLookFiles.h" />
@@ -70,6 +71,7 @@
     <ClCompile Include="source\App\Windows\SEModeEditorLayers.cpp" />
     <ClCompile Include="source\App\Windows\SEModeEditorTools.cpp" />
     <ClCompile Include="source\App\Windows\SETouchBarApp.cpp" />
+    <ClCompile Include="source\App\Windows\SEWindowFrames.cpp" />
     <ClCompile Include="source\App\Windows\SEWindowsHelpers.cpp" />
     <ClCompile Include="source\App\Windows\SEWindowsLook.cpp" />
     <ClCompile Include="source\App\Windows\SEWindowsLookFiles.cpp" />
@@ -170,7 +172,7 @@
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
-      <AdditionalDependencies>winusb.lib;setupapi.lib;hid.lib;comctl32.lib;comdlg32.lib;taskschd.lib;wtsapi32.lib;powrprof.lib;dxva2.lib;windowscodecs.lib;windowsapp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>winusb.lib;setupapi.lib;hid.lib;comctl32.lib;comdlg32.lib;taskschd.lib;wtsapi32.lib;powrprof.lib;dwmapi.lib;dxva2.lib;windowscodecs.lib;windowsapp.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <ResourceCompile>
       <AdditionalIncludeDirectories>data;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>

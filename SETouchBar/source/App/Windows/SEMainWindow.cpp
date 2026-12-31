@@ -56,7 +56,8 @@ enum eSEControlId
 	SETOUCHBAR_SIGN_IN_KEYS,
 	SETOUCHBAR_WINDOWS_LOOK,
 	SETOUCHBAR_BORDER,
-	SETOUCHBAR_TRAY_BORDER
+	SETOUCHBAR_TRAY_BORDER,
+	SETOUCHBAR_FRAMES
 };
 
 DWORD ReadSetting( const wchar_t* _wszKey, const wchar_t* _wszName, DWORD _dwFallback )
@@ -123,6 +124,7 @@ int SEMainWindow::Run( HINSTANCE _Instance, bool _bInTray, bool _bSignIn )
 	m_Settings.m_FunctionKeysFirst = ReadSetting( SETOUCHBAR_SETTINGS_KEY, L"FunctionKeysFirst", bootCampFunctionKeys ) != 0;
 	m_Settings.m_AppControls = ReadSetting( SETOUCHBAR_SETTINGS_KEY, L"AppControls", 1 ) != 0;
 	m_Settings.m_Border = ReadSetting( SETOUCHBAR_SETTINGS_KEY, L"Border", 0 ) != 0;
+	m_bFrames = ReadSetting( SETOUCHBAR_SETTINGS_KEY, L"WindowFrames", 0 ) != 0;
 
 	wchar_t id[200];
 	DWORD size = sizeof( id );
@@ -224,6 +226,12 @@ LRESULT SEMainWindow::Handle( UINT _uiMessage, WPARAM _W, LPARAM _L )
 		return 0;
 	case WM_DPICHANGED:
 		LayOut();
+		return 0;
+	case WM_SETTINGCHANGE:
+		if ( _W == SPI_SETHIGHCONTRAST )
+		{
+			ShowFrames();
+		}
 		return 0;
 	case WM_PAINT:
 		PaintBanner();
@@ -333,6 +341,7 @@ LRESULT SEMainWindow::Handle( UINT _uiMessage, WPARAM _W, LPARAM _L )
 	{
 		NOTIFYICONDATAW tray = TrayIcon();
 		Shell_NotifyIconW( NIM_DELETE, &tray );
+		m_Frames.TakeOff();
 		StopStrip();
 		m_pBar->Stop();
 		PostQuitMessage( 0 );
@@ -356,6 +365,14 @@ void SEMainWindow::CreateControls()
 	m_Mode = Control( L"COMBOBOX", L"", WS_TABSTOP | WS_VSCROLL | CBS_DROPDOWNLIST | CBS_OWNERDRAWFIXED | CBS_HASSTRINGS, SETOUCHBAR_MODE );
 	m_Customize = Control( L"BUTTON", L"Customize...", WS_TABSTOP, SETOUCHBAR_CUSTOMIZE );
 	m_WindowsLook = Control( L"BUTTON", L"", WS_TABSTOP | BS_AUTOCHECKBOX, SETOUCHBAR_WINDOWS_LOOK );
+	m_FramesBox = Control( L"BUTTON", L"Give all windows the look's corners, border and title bar", WS_TABSTOP | BS_AUTOCHECKBOX, SETOUCHBAR_FRAMES );
+	if ( !SEWindowFrames::IsAvailable( m_Window ) )
+	{
+		m_bFrames = false;
+		EnableWindow( m_FramesBox, FALSE );
+		SetWindowTextW( m_FramesBox, L"Give all windows the look's frame (needs Windows 11)" );
+	}
+	SendMessageW( m_FramesBox, BM_SETCHECK, m_bFrames, 0 );
 	m_Border = Control( L"BUTTON", L"Carry the look on as a border around the whole screen", WS_TABSTOP | BS_AUTOCHECKBOX, SETOUCHBAR_BORDER );
 	EnableWindow( m_Border, !m_bHasTouchBar ); // until the keys are on the screen
 	m_FunctionKeys =
@@ -392,7 +409,7 @@ void SEMainWindow::LayOut()
 	m_Normal = Font( 14, FW_NORMAL );
 	m_Large = Font( 18, FW_SEMIBOLD );
 
-	const int signIn = m_bHasTouchBar ? 418 : 390;
+	const int signIn = m_bHasTouchBar ? 446 : 418;
 	const int bottom = signIn + ( m_bCanHaveSignInKeys ? 62 : 34 ); // of the last row
 
 	const struct
@@ -406,10 +423,11 @@ void SEMainWindow::LayOut()
 		{ m_ModeLabel, 214, 20, m_Normal },
 		{ m_Mode, 236, 400, m_Normal }, // with its list
 		{ m_WindowsLook, 278, 24, m_Normal },
-		{ m_FunctionKeys, 334, 24, m_Normal },
-		{ m_AppControls, 362, 24, m_Normal },
-		{ m_ShowStrip, 390, 24, m_Normal },
-		{ m_Border, 306, 24, m_Normal },
+		{ m_FramesBox, 306, 24, m_Normal },
+		{ m_FunctionKeys, 362, 24, m_Normal },
+		{ m_AppControls, 390, 24, m_Normal },
+		{ m_ShowStrip, 418, 24, m_Normal },
+		{ m_Border, 334, 24, m_Normal },
 		{ m_SignIn, signIn, 24, m_Normal },
 		{ m_SignInKeys, signIn + 28, 24, m_Normal },
 		{ m_EditApps, bottom, 30, m_Normal },
@@ -514,6 +532,7 @@ void SEMainWindow::ModeChanged()
 	InvalidateRect( m_ModeLabel, nullptr, TRUE );
 	ShowWindowsLook();
 	SetTimer( m_Window, SETOUCHBAR_FOLLOW_TIMER, 1500, nullptr ); // starts over with each look flipped through
+	ShowFrames();
 	m_Preview.SetMode( entry.m_Style, false, 0 );
 	m_Preview.SetFaces( SampleFaces(), 1, 0, true );
 
@@ -629,6 +648,11 @@ void SEMainWindow::Command( int _iId )
 		break;
 	case SETOUCHBAR_BORDER:
 		ShowBorder( SendMessageW( m_Border, BM_GETCHECK, 0, 0 ) != 0 );
+		break;
+	case SETOUCHBAR_FRAMES:
+		m_bFrames = SendMessageW( m_FramesBox, BM_GETCHECK, 0, 0 ) != 0;
+		WriteSetting( L"WindowFrames", m_bFrames );
+		ShowFrames();
 		break;
 	case SETOUCHBAR_TRAY_BORDER:
 		ShowBorder( !m_Settings.m_Border );
@@ -879,6 +903,19 @@ void SEMainWindow::StopStrip()
 		PeekMessageW( &message, nullptr, 0, 0, PM_NOREMOVE | PM_QS_SENDMESSAGE );
 	}
 	m_pStrip->Stop();
+}
+
+void SEMainWindow::ShowFrames()
+{
+	const SEModeEntry mode = m_Modes.Find( m_Modes.CurrentId() );
+	if ( m_bFrames && mode.m_Style )
+	{
+		m_Frames.Wear( mode.m_Style->m_Windows.m_Frame );
+	}
+	else
+	{
+		m_Frames.TakeOff();
+	}
 }
 
 void SEMainWindow::ShowStrip( bool _bShow )
