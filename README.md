@@ -86,6 +86,12 @@ get everything back as it was, except what you have changed yourself since; remo
 does the same. A wallpaper slide show or Windows Spotlight is left alone. It only uses Windows' own
 settings, so buttons and window frames keep their shape.
 
+**Give all windows the look's corners, border and title bar** (Windows 11) goes a step further, for
+the windows of every program: square corners and a navy title bar for Windows 95, for example.
+It works with or without the setting above, follows the look you choose, and ends when you untick
+it or quit the app. Browsers and other programs that draw their own title bar keep its color, and
+buttons stay as they are.
+
 **Start when I sign in to Windows** opens the app in the tray and carries on as you left it.
 After **Stop**, it leaves Boot Camp's own keys alone until you press Start again.
 

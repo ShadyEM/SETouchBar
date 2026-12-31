@@ -5,7 +5,7 @@ if(WIN32)
     add_executable(SETouchBar WIN32 ${APP_FILES} data/SETouchBar.rc)
     set_source_files_properties(data/SETouchBar.rc PROPERTIES OBJECT_DEPENDS "${APP_MODES};${CMAKE_CURRENT_SOURCE_DIR}/data/SEVersion.h"
         INCLUDE_DIRECTORIES ${CMAKE_CURRENT_SOURCE_DIR}/data)
-    target_link_libraries(SETouchBar PRIVATE touchbar user32 gdi32 shell32 advapi32 comctl32 comdlg32 ole32 oleaut32 taskschd wtsapi32 powrprof dxva2 windowscodecs windowsapp)
+    target_link_libraries(SETouchBar PRIVATE touchbar user32 gdi32 shell32 advapi32 comctl32 comdlg32 ole32 oleaut32 taskschd wtsapi32 powrprof dwmapi dxva2 windowscodecs windowsapp)
     add_dependencies(SETouchBar touchbar-setup)
 else()
     list(FILTER APP_FILES EXCLUDE REGEX "/Windows/")

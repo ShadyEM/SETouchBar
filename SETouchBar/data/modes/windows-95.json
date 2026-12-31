@@ -39,6 +39,7 @@
   ],
   "windows": {
     "accent": "#000080", "taskbar": "#c0c0c0", "pitch": 90, "rows": 360,
+    "frame": { "corners": "square", "border": "#c0c0c0", "title": "#000080" },
     "wallpaper": [
       { "type": "box", "color": "#008080" }
     ]

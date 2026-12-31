@@ -44,6 +44,7 @@
   ],
   "windows": {
     "accent": "#0000aa", "taskbar": "#000080", "dark": true, "pointer": "#ffff55", "pitch": 60, "rows": 240, "emblem": 40,
+    "frame": { "corners": "square" },
     "wallpaper": [
       { "type": "box", "color": "#0000aa" },
       { "type": "outline", "color": "#00aaaa", "thickness": 2, "left": 8, "right": 8, "top": 8, "bottom": 32 },

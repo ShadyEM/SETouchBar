@@ -38,6 +38,7 @@
   ],
   "windows": {
     "accent": "#6e6e6e", "taskbar": "#f0f0f0", "pointer": "#000000", "pointerLine": "#ffffff", "sound": "soft", "pitch": 70, "rows": 720,
+    "frame": { "corners": "square", "border": "#000000", "title": "#dcdcdc" },
     "wallpaper": [
       { "type": "checker", "colors": ["#b4b4b4", "#8c8c8c"], "size": 1 }
     ]

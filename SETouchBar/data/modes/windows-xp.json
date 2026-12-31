@@ -50,6 +50,7 @@
   ],
   "windows": {
     "accent": "#0054e3", "taskbar": "#245edc", "rows": 4320,
+    "frame": { "corners": "small" },
     "wallpaper": [
       { "type": "meadow" }
     ]
